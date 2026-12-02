@@ -1,0 +1,23 @@
+[
+  {
+    "path": "Project_KRR_Zxw/system/ner/output/model/ner_model.ckpt",
+    "required": true,
+    "purpose": "原 Flask 基线 NER",
+    "bytes": 412886731,
+    "sha256": "f7ec33c819726b62b3b99c9f66e477a8ae574493263a5dbeff76c4897e0d3ffe"
+  },
+  {
+    "path": "Project_KRR_Zxw/system/pretrained_model/bert-base-chinese/pytorch_model.bin",
+    "required": false,
+    "purpose": "可选 BERT 训练初始权重",
+    "bytes": 411577189,
+    "sha256": "8a693db616eaf647ed2bfe531e1fa446637358fc108a8bf04e8d4db17e837ee9"
+  },
+  {
+    "path": "Project_KRR_Zxw/system/pretrained_model/roberta_base_chinese/pytorch_model.bin",
+    "required": false,
+    "purpose": "可选 RoBERTa 训练初始权重",
+    "bytes": 411578582,
+    "sha256": "46a572dbc086c752c4ec15ff8a09ef1a9e344a46f756d472cfb8cbfa5d937168"
+  }
+]

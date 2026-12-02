@@ -1,0 +1,11 @@
+flask>=3.1,<4
+flask-cors>=6,<7
+numpy>=1.26,<2
+python-dotenv>=1,<2
+py2neo==2021.2.4
+pytorch-crf==0.7.2
+requests>=2.32,<3
+tensorboardX>=2.6,<3
+torch>=2.9,<3
+tqdm>=4.67,<5
+transformers==4.42.4
