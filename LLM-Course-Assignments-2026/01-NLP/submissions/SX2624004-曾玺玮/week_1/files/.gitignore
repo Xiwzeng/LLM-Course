@@ -1,0 +1,7 @@
+.env
+api.txt
+.runtime/
+.venv/
+.venv-legacy/
+__pycache__/
+
