@@ -1,0 +1,11 @@
+chromadb>=1.0,<2
+datasets>=3,<5
+fastapi>=0.115,<1
+httpx>=0.28,<1
+neo4j>=5.26,<7
+python-dotenv>=1,<2
+safetensors>=0.5,<1
+torch>=2.9,<3
+transformers>=4.51,<5
+uvicorn>=0.34,<1
+
