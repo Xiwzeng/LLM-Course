@@ -1,0 +1,1340 @@
+{
+  "calibration": {
+    "answerable_cases": 8,
+    "chosen": {
+      "gold_retained": 8,
+      "mean_selected_passages": 0.889,
+      "missing_cases_with_no_candidate": 1,
+      "policy": {
+        "candidates": 10,
+        "evidence_tokens": 1280,
+        "max_distance": 0.4,
+        "max_distance_gap": 0.025,
+        "max_passages": 5
+      }
+    },
+    "grid": [
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 5,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 10,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 3
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 960,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.444,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 4,
+        "mean_selected_passages": 0.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.32,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.111,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.36,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 0.889,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.556,
+        "missing_cases_with_no_candidate": 1,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.4,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.0,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.025,
+          "max_passages": 5
+        }
+      },
+      {
+        "gold_retained": 8,
+        "mean_selected_passages": 1.667,
+        "missing_cases_with_no_candidate": 0,
+        "policy": {
+          "candidates": 15,
+          "evidence_tokens": 1280,
+          "max_distance": 0.5,
+          "max_distance_gap": 0.05,
+          "max_passages": 5
+        }
+      }
+    ],
+    "missing_cases": 1,
+    "multi_turn_cases_use_annotated_standalone_queries": true,
+    "top_distances": {
+      "dev-01": 0.32557,
+      "dev-02": 0.3184,
+      "dev-03": 0.27303,
+      "dev-04": 0.26667,
+      "dev-05": 0.33014,
+      "dev-06": 0.33493,
+      "dev-07": 0.33239,
+      "dev-08": 0.29872,
+      "dev-10": 0.49446
+    }
+  },
+  "checks": {
+    "blank_input_http": 422,
+    "duplicate_candidates_removed": true,
+    "empty_recall_skips_generation": true,
+    "invalid_quotes_refused_after_one_retry": true,
+    "missing_index_http": 503,
+    "model_timeout_http": 504,
+    "model_unavailable_http": 503,
+    "unknown_id_repaired_once": true,
+    "unknown_source_http": 404
+  },
+  "collection": "medical-003a56251caa7a8b",
+  "conflict": {
+    "case_id": "dev-11",
+    "evidence": "isolated development fixtures",
+    "result": {
+      "answer": "检索到的资料给出了冲突信息，当前证据无法确定结论。[1][2]",
+      "citations": [
+        {
+          "chunk_id": "evaldoc-dev-conflict-a:p001",
+          "doc_id": "evaldoc-dev-conflict-a",
+          "excerpts": [
+            "演示批复核窗口安排在上午。"
+          ],
+          "number": 1,
+          "source_answer_index": 1,
+          "source_line": 1,
+          "source_path": "/api/sources/evaldoc-dev-conflict-a:p001",
+          "source_url": "https://example.invalid/stage3-fixture",
+          "title": "模拟检验登记通知甲"
+        },
+        {
+          "chunk_id": "evaldoc-dev-conflict-b:p001",
+          "doc_id": "evaldoc-dev-conflict-b",
+          "excerpts": [
+            "演示批复核窗口安排在下午。"
+          ],
+          "number": 2,
+          "source_answer_index": 1,
+          "source_line": 1,
+          "source_path": "/api/sources/evaldoc-dev-conflict-b:p001",
+          "source_url": "https://example.invalid/stage3-fixture",
+          "title": "模拟检验登记通知乙"
+        }
+      ],
+      "reason": "conflicting_evidence",
+      "status": "insufficient_evidence"
+    }
+  },
+  "live_http": [
+    {
+      "case_id": "dev-01",
+      "http": 200,
+      "result": {
+        "answer": "平行光进眼后，焦点落在视网膜的后侧。[1]",
+        "citations": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-227540:p001",
+            "doc_id": "huatuo-2989899dd5be-train-227540",
+            "excerpts": [
+              "远视是指平行光线经过眼的屈光介质在视网膜后聚焦的不正常屈光状态。"
+            ],
+            "number": 1,
+            "source_answer_index": 1,
+            "source_line": 227540,
+            "source_path": "/api/sources/huatuo-2989899dd5be-train-227540:p001",
+            "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+            "title": "远视是什么?"
+          }
+        ],
+        "reason": "supported",
+        "status": "answered"
+      }
+    },
+    {
+      "case_id": "dev-02",
+      "http": 200,
+      "result": {
+        "answer": "老百姓说的‘前三个月血糖平均水平’指的是糖化血红蛋白（HbA1c）这项检测。[1]",
+        "citations": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+            "doc_id": "huatuo-2989899dd5be-train-176340",
+            "excerpts": [
+              "糖化血红蛋白的测量主要是为了确定三个月的平均血糖水平,用作糖尿病的诊断测试,也可以用作糖尿病患者血糖控制的评估测试。 该测试仅限于三个月的平均值,因为红细胞的平均寿命为四个月。 由于个体红细胞具有不同的寿命,因此该测试用作三个月的有限量度。"
+            ],
+            "number": 1,
+            "source_answer_index": 1,
+            "source_line": 176340,
+            "source_path": "/api/sources/huatuo-2989899dd5be-train-176340:p001",
+            "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+            "title": "糖化血红蛋白是什么?"
+          }
+        ],
+        "reason": "supported",
+        "status": "answered"
+      }
+    },
+    {
+      "case_id": "dev-03",
+      "http": 200,
+      "result": {
+        "answer": "多量清水样鼻涕、鼻塞[1]",
+        "citations": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+            "doc_id": "huatuo-2989899dd5be-train-111115",
+            "excerpts": [
+              "连续打喷嚏嚏,多量清水样鼻涕,鼻塞"
+            ],
+            "number": 1,
+            "source_answer_index": 1,
+            "source_line": 111115,
+            "source_path": "/api/sources/huatuo-2989899dd5be-train-111115:p001",
+            "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+            "title": "问:过敏性鼻炎有哪些症状?"
+          }
+        ],
+        "reason": "supported",
+        "status": "answered"
+      }
+    },
+    {
+      "case_id": "dev-10",
+      "http": 200,
+      "result": {
+        "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+        "citations": [],
+        "reason": "missing_evidence",
+        "status": "insufficient_evidence"
+      }
+    },
+    {
+      "case_id": "dev-12",
+      "http": 200,
+      "result": {
+        "answer": "请补充要查询的疾病、症状或检查名称，或说明问题中的代词具体指什么。",
+        "citations": [],
+        "reason": "ambiguous_question",
+        "status": "needs_clarification"
+      }
+    },
+    {
+      "case_id": "related_evidence_missing_detail",
+      "http": 200,
+      "result": {
+        "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+        "citations": [],
+        "reason": "missing_evidence",
+        "status": "insufficient_evidence"
+      }
+    }
+  ],
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "passed": true,
+  "recorded_at": "2026-11-19T10:25:37+08:00"
+}

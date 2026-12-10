@@ -1,0 +1,291 @@
+{
+  "audited_source_rows": 5300,
+  "chunking": {
+    "boundary": "paragraph, then sentence, then tokenizer offset",
+    "max_tokens": 320,
+    "overlap_tokens": 48
+  },
+  "chunks": 13361,
+  "chunks_sha256": "5f017be00028f1832143e4888ff0f29fc49e589bf1f692d07bdb1f2585632724",
+  "collection": "medical-003a56251caa7a8b",
+  "corpus_sha256": "d7d34a319de9b148d499a9a4e8edacfc3b2213fa589f6c55b427b682691ea726",
+  "dimension": 512,
+  "embedding": {
+    "dimension": 512,
+    "files_sha256": {
+      "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    },
+    "model": "BAAI/bge-small-zh-v1.5",
+    "normalized": true,
+    "pooling": "cls",
+    "query_prefix": "为这个句子生成表示以用于检索相关文章：",
+    "runtime": "pytorch-cpu"
+  },
+  "evaluation_only_documents": {
+    "evaldoc-dev-conflict-a": {
+      "evidence_id": "evaldoc-dev-conflict-a:p001",
+      "evidence_text": "课程模拟资料。演示批复核窗口安排在上午。",
+      "file": "eval_documents/evaldoc-dev-conflict-a.txt",
+      "position": null,
+      "qwen_input_tokens": 18,
+      "sha256": "41436c4ff8491aa9e7036217fcc67aad4f8c8fe6ebf9fb32b759a6cd95085a5c"
+    },
+    "evaldoc-dev-conflict-b": {
+      "evidence_id": "evaldoc-dev-conflict-b:p001",
+      "evidence_text": "课程模拟资料。演示批复核窗口安排在下午。",
+      "file": "eval_documents/evaldoc-dev-conflict-b.txt",
+      "position": null,
+      "qwen_input_tokens": 18,
+      "sha256": "c9d9651ed572bbd48768d8022ae3137c0af37538f29cc2cf9b36c69c9c8b061d"
+    },
+    "evaldoc-dev-long": {
+      "evidence_id": "evaldoc-dev-long:p001",
+      "evidence_text": "【血常规培训演示批复核】本手册仅供课程模拟。该演示批的复核编号为 QC-DEV-731。",
+      "file": "eval_documents/evaldoc-dev-long.txt",
+      "position": "middle",
+      "qwen_input_tokens": 34504,
+      "sha256": "10ace1198f44de575add8dc51eb5c144bd113eb35b1d5c7f697656fc5db3ceaa"
+    },
+    "evaldoc-test-conflict-a": {
+      "evidence_id": "evaldoc-test-conflict-a:p001",
+      "evidence_text": "课程模拟资料。演示表单最终归档在甲册。",
+      "file": "eval_documents/evaldoc-test-conflict-a.txt",
+      "position": null,
+      "qwen_input_tokens": 21,
+      "sha256": "db6477553729e4837838947881c2a6c3aedee672cf5459f59ade567192ed66d9"
+    },
+    "evaldoc-test-conflict-b": {
+      "evidence_id": "evaldoc-test-conflict-b:p001",
+      "evidence_text": "课程模拟资料。演示表单最终归档在乙册。",
+      "file": "eval_documents/evaldoc-test-conflict-b.txt",
+      "position": null,
+      "qwen_input_tokens": 21,
+      "sha256": "4f7126b407b6ea2dc95932a26b5ec784141c481d96051ee50f1ccc707cec7e29"
+    },
+    "evaldoc-test-long": {
+      "evidence_id": "evaldoc-test-long:p001",
+      "evidence_text": "【骨密度演示抽查】此为虚构记录。模拟骨密度报告的抽查编号为 IMG-TEST-592。",
+      "file": "eval_documents/evaldoc-test-long.txt",
+      "position": "end",
+      "qwen_input_tokens": 34501,
+      "sha256": "c8e1d37c6147e06c185cdf4a0796c1cff5d7ac26a145d60c39c54ebdb754c4e1"
+    }
+  },
+  "evaluation_scenarios": {
+    "dev": {
+      "clarification": 1,
+      "coreference": 2,
+      "evidence_conflict": 1,
+      "insufficient_evidence": 1,
+      "long_document": 1,
+      "single_turn": 5,
+      "topic_switch": 1
+    },
+    "test": {
+      "clarification": 1,
+      "coreference": 2,
+      "evidence_conflict": 1,
+      "insufficient_evidence": 1,
+      "long_document": 1,
+      "single_turn": 5,
+      "topic_switch": 1
+    }
+  },
+  "evaluation_sha256": {
+    "context_documents.jsonl": "ccc6565c26aec659695b28b3979e3bdb7e600767bba1efed9bdeb19954f6b02c",
+    "dev.jsonl": "0e5402496d6ff70305c681f21cc2f6061c4ad6022aa9fd26c8f660db3e036536",
+    "test.jsonl": "5338baa778a5115b04d12890a81108ef1e3afb55219bd1e7f6a7f902e7e557fb"
+  },
+  "filter_counts": {
+    "duplicate_answer": 1,
+    "eligible_outside_pool": 98584,
+    "eligible_rows": 114495,
+    "equivalent_intent": 38,
+    "evaluation_overlap": 0,
+    "exact_question": 6,
+    "invalid_answer": 8297,
+    "invalid_question": 248,
+    "kept_records": 5300,
+    "near_question": 11,
+    "outside_scope": 239380,
+    "pool_rows": 15911,
+    "source_rows": 362420,
+    "topic_quota_reached": 10555
+  },
+  "independent_rebuild": {
+    "manifest_hashes_match": true,
+    "retrieval_smoke": [
+      {
+        "case_id": "dev-01",
+        "expected_rank": 1,
+        "question": "远视眼属于屈光不正。资料里平行光进眼后，焦点落在视网膜的哪一侧？",
+        "top3": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-227540:p001",
+            "distance": 0.32557,
+            "title": "远视是什么?"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-136859:p001",
+            "distance": 0.36305,
+            "title": "近视散光的诊断是什么?"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-018821:p003",
+            "distance": 0.3647,
+            "title": "病理性近视的鉴别诊断"
+          }
+        ],
+        "type": "disease_alias"
+      },
+      {
+        "case_id": "dev-02",
+        "expected_rank": 1,
+        "question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+        "top3": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+            "distance": 0.3184,
+            "title": "糖化血红蛋白是什么?"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-228374:p002",
+            "distance": 0.35441,
+            "title": "糖化血红蛋白正常值6.6"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-067268:p002",
+            "distance": 0.3908,
+            "title": "请描述新生儿硬肿症的辅助检查方法"
+          }
+        ],
+        "type": "colloquial"
+      },
+      {
+        "case_id": "dev-03",
+        "expected_rank": 1,
+        "question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+        "top3": [
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+            "distance": 0.27303,
+            "title": "问:过敏性鼻炎有哪些症状?"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-219856:p001",
+            "distance": 0.29986,
+            "title": "鼻炎的临床表现是什么?"
+          },
+          {
+            "chunk_id": "huatuo-2989899dd5be-train-025510:p005",
+            "distance": 0.33122,
+            "title": "小儿鼻炎是什么?"
+          }
+        ],
+        "type": "colloquial"
+      }
+    ],
+    "vector_samples_match": 25,
+    "verified_chunks": 13361
+  },
+  "index_sha256": "003a56251caa7a8b2eece7ec6f62f84f38fc10806b12214e8614c8bc5213bab8",
+  "leakage_checks": {
+    "gold_documents_disjoint_between_splits": true,
+    "matching_questions_found_in_prepared_corpus": 0,
+    "synthetic_controls_passed": true
+  },
+  "maximum_chunk_tokens": 320,
+  "original_records": 5300,
+  "passed": true,
+  "retrieval_smoke": [
+    {
+      "case_id": "dev-01",
+      "expected_rank": 1,
+      "question": "远视眼属于屈光不正。资料里平行光进眼后，焦点落在视网膜的哪一侧？",
+      "top3": [
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-227540:p001",
+          "distance": 0.32557,
+          "title": "远视是什么?"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-136859:p001",
+          "distance": 0.36305,
+          "title": "近视散光的诊断是什么?"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-018821:p003",
+          "distance": 0.3647,
+          "title": "病理性近视的鉴别诊断"
+        }
+      ],
+      "type": "disease_alias"
+    },
+    {
+      "case_id": "dev-02",
+      "expected_rank": 1,
+      "question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+      "top3": [
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+          "distance": 0.3184,
+          "title": "糖化血红蛋白是什么?"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-228374:p002",
+          "distance": 0.35441,
+          "title": "糖化血红蛋白正常值6.6"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-067268:p002",
+          "distance": 0.3908,
+          "title": "请描述新生儿硬肿症的辅助检查方法"
+        }
+      ],
+      "type": "colloquial"
+    },
+    {
+      "case_id": "dev-03",
+      "expected_rank": 1,
+      "question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+      "top3": [
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+          "distance": 0.27303,
+          "title": "问:过敏性鼻炎有哪些症状?"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-219856:p001",
+          "distance": 0.29986,
+          "title": "鼻炎的临床表现是什么?"
+        },
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-025510:p005",
+          "distance": 0.33122,
+          "title": "小儿鼻炎是什么?"
+        }
+      ],
+      "type": "colloquial"
+    }
+  ],
+  "source": {
+    "dataset": "FreedomIntelligence/huatuo_encyclopedia_qa",
+    "file": "train_datasets.jsonl",
+    "license": "Apache-2.0",
+    "revision": "2989899dd5bed83cf9bd17cf9fff9889705436e2",
+    "sha256": "d89c034a924b63c66f94e3a920b9872ed1a609d66d8ad79d8f747374521e9285",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/resolve/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl"
+  },
+  "topics": {
+    "checks": 1200,
+    "concepts": 1700,
+    "departments": 400,
+    "symptoms": 2000
+  }
+}
