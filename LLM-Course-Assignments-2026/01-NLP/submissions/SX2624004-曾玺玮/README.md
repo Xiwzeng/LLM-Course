@@ -4,12 +4,12 @@
 
 ## 四周源码
 
-| 周次 | 内容 |
-| --- | --- |
-| [第 1 周](week_1/README.md) | Flask、NER、Neo4j 和 DeepSeek API 基线 |
-| [第 2 周](week_2/README.md) | 语料、Chroma、纯向量 RAG 和证据回查 |
-| [第 3 周](week_3/README.md) | 多轮、长文档和 FastAPI Demo |
-| [第 4 周](week_4/README.md) | 图谱融合、降级回退、正式评测及附加实验 |
+| 周次 | 内容 | 验证记录 |
+| --- | --- | --- |
+| [第 1 周](week_1/README.md) | Flask、NER、Neo4j 和 DeepSeek API 基线 | [首轮测试](week_1/files/Project_KRR_Zxw/baseline/stage1_results.json) · [药名补测](week_1/files/Project_KRR_Zxw/baseline/stage1_drug_check.json) |
+| [第 2 周](week_2/README.md) | 语料、Chroma、纯向量 RAG 和证据回查 | [数据处理](week_2/files/Project_KRR_Zxw/rag/evaluation/stage2_validation.json) · [纯向量问答](week_2/files/Project_KRR_Zxw/rag/evaluation/stage3_validation.json) |
+| [第 3 周](week_3/README.md) | 多轮、长文档和 FastAPI Demo | [会话、长文档与网页](week_3/files/Project_KRR_Zxw/rag/evaluation/stage4_validation.json) |
+| [第 4 周](week_4/README.md) | 图谱融合、降级回退、正式评测及附加实验 | [图谱融合](week_4/files/Project_KRR_Zxw/rag/evaluation/stage5_validation.json) · [正式评测](week_4/files/Project_KRR_Zxw/rag/evaluation/stage6_metrics.json) |
 
 ## 组装与环境
 
