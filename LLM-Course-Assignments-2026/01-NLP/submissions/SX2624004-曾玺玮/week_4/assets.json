@@ -1,0 +1,9 @@
+[
+  {
+    "path": "Project_KRR_Zxw/system/ner/output/model/model.safetensors",
+    "required": true,
+    "purpose": "图谱融合 NER",
+    "bytes": 412780752,
+    "sha256": "4237711e7e8c0049eafa4609ad5417a45c81959af5b42211422a38f7911e049b"
+  }
+]
