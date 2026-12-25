@@ -11,9 +11,9 @@
 | 图谱检索与回退 | 在 3 道补充开发题上，融合模式答对并引用全部标注关系的题数为 3/3，纯向量为 0/3。模拟 Neo4j 断开后，系统回退到纯向量，返回的证据编号与直接使用纯向量一致 |
 | 固定测试集 | 12 题、3 种方案，共 36 次调用。自建基线在适用的 10 题中答对 4 题，另外 2 题依赖文档输入。纯向量和融合各答对 6/12 题，引用 F1 分别为 77.8% 和 73.7% |
 | 连续六轮对话 | 每种模式各跑 2 段六轮会话，扣除 1 轮用于设置歧义的输入，两种模式均通过 9/11 个计分轮次。第六轮能回到首轮话题，也出现过把含糊指代直接当作某个检查项目的情况 |
-| 长文档与复现 | 两种模式在固定测试中各实际输入 37,324 tokens，均找到文末编号并回查了引文。独立重建核对了全部 13,361 个证据块 |
+| 长文档与复现 | 两种模式在固定测试中各实际输入 37,324 tokens，均找到文末编号并回查了引文。[独立重建](files/Project_KRR_Zxw/rag/evaluation/stage6_rebuild.json)核对了全部 13,361 个证据块 |
 
-补充开发题专门考察药名、别名和多实体关系。固定测试集上，两种 RAG 的答案准确率持平，图谱融合多引用了一条标注范围外的记录。 [融合验收](files/Project_KRR_Zxw/rag/evaluation/stage5_validation.json) · [正式指标](files/Project_KRR_Zxw/rag/evaluation/stage6_metrics.json) · [会话记录](files/Project_KRR_Zxw/rag/evaluation/stage6_multiturn.json)
+[补充开发题](files/Project_KRR_Zxw/rag/evaluation/stage5_graph_dev.jsonl)专门考察药名、别名和多实体关系。固定测试集上，两种 RAG 的答案准确率持平，图谱融合多引用了一条标注范围外的记录。 [融合验收](files/Project_KRR_Zxw/rag/evaluation/stage5_validation.json) · [正式指标](files/Project_KRR_Zxw/rag/evaluation/stage6_metrics.json) · [会话记录](files/Project_KRR_Zxw/rag/evaluation/stage6_multiturn.json)
 
 ## 问题与解决方案
 
