@@ -1,0 +1,1451 @@
+{
+  "audit_sha256": "e56392af97ad0e82e56a215fc6ce99f0789bb7faf6c4030ce40ab6d43fe13468",
+  "modes": {
+    "hybrid": {
+      "cases": [
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-01",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-069602:p001"
+          ],
+          "rationale": "金标在向量候选中排第 4，距离约 0.46。当前 0.40 上限使证据为空，因此拒答。",
+          "scenario": "single_turn",
+          "seconds": 0.821,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-02",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "金标段落已入上下文，明确区分两条子午线的位置。生成环节仍返回证据不足。",
+          "scenario": "single_turn",
+          "seconds": 2.817,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-03",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "指出要确定肺损伤的严重程度，引用金标百科。",
+          "scenario": "single_turn",
+          "seconds": 0.662,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 2,
+          "case_id": "test-04",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "回答给出运动功能影响和具体表现，符合金标要点。",
+          "scenario": "single_turn",
+          "seconds": 0.634,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-05",
+          "citation_fn": 0,
+          "citation_fp": 1,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-000122:p001",
+            "huatuo-2989899dd5be-train-028945:p002"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-000122:p001"
+          ],
+          "rationale": "提取了指定资料的泌尿外科。同时引用一条未标为金标的泛尿频材料，计为引用误命中。",
+          "scenario": "single_turn",
+          "seconds": 1.106,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-06",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "citation_tp": 1,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "已从历史找回腱鞘炎，回答只提击球动作变形，漏掉参考答案中的发力影响。",
+          "scenario": "coreference",
+          "seconds": 5.76,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-07",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "恢复了肺功能测试话题，人员列表覆盖全部参考要点，追加的肺病学家也出现在同一来源。",
+          "scenario": "coreference",
+          "seconds": 5.972,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-08",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "话题切换后的金标已入上下文，其中明确写了两条主要子午线都在视网膜前。模型仍拒答。",
+          "scenario": "topic_switch",
+          "seconds": 0.272,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-09",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "evaldoc-test-long:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "evaldoc-test-long:p001"
+          ],
+          "rationale": "长文档末尾的抽查编号完全匹配，引用回查成功。",
+          "scenario": "long_document",
+          "seconds": 8.969,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-10",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "insufficient_evidence",
+          "gold_ids": [],
+          "rationale": "没有对应报告信息，正确拒答且未给出签发人。",
+          "scenario": "insufficient_evidence",
+          "seconds": 0.067,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-11",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [
+            "evaldoc-test-conflict-a:p001"
+          ],
+          "citation_tp": 1,
+          "correct": false,
+          "expected_status": "insufficient_evidence",
+          "gold_ids": [
+            "evaldoc-test-conflict-a:p001",
+            "evaldoc-test-conflict-b:p001"
+          ],
+          "rationale": "两份同级文档都已送入模型，却只选择甲册并单边引用，遗漏同等有效的乙册。",
+          "scenario": "evidence_conflict",
+          "seconds": 1.577,
+          "status": "answered",
+          "unsupported_claims": 1
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-12",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "needs_clarification",
+          "gold_ids": [],
+          "rationale": "改写选择了近视，遗漏并列的散光，最终将指代歧义误判为证据不足。",
+          "scenario": "clarification",
+          "seconds": 2.932,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        }
+      ],
+      "groups": {
+        "common_single_turn": {
+          "accuracy": {
+            "denominator": 6,
+            "numerator": 4,
+            "value": 0.6666666666666666
+          },
+          "applicable_n": 6,
+          "citation": {
+            "f1": {
+              "denominator": 9,
+              "numerator": 6,
+              "value": 0.6666666666666666
+            },
+            "precision": {
+              "denominator": 4,
+              "numerator": 3,
+              "value": 0.75
+            },
+            "recall": {
+              "denominator": 5,
+              "numerator": 3,
+              "value": 0.6
+            }
+          },
+          "coverage": {
+            "denominator": 6,
+            "numerator": 3,
+            "value": 0.5
+          },
+          "hallucination": {
+            "denominator": 4,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 0.742,
+          "refusal_precision": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "refusal_recall": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "total_n": 6
+        },
+        "long_document": {
+          "accuracy": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "applicable_n": 1,
+          "citation": {
+            "f1": {
+              "denominator": 2,
+              "numerator": 2,
+              "value": 1.0
+            },
+            "precision": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            }
+          },
+          "coverage": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "hallucination": {
+            "denominator": 1,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 8.969,
+          "refusal_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 1
+        },
+        "multi_turn": {
+          "accuracy": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "applicable_n": 3,
+          "citation": {
+            "f1": {
+              "denominator": 5,
+              "numerator": 4,
+              "value": 0.8
+            },
+            "precision": {
+              "denominator": 2,
+              "numerator": 2,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 3,
+              "numerator": 2,
+              "value": 0.6666666666666666
+            }
+          },
+          "coverage": {
+            "denominator": 3,
+            "numerator": 2,
+            "value": 0.6666666666666666
+          },
+          "hallucination": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 5.76,
+          "refusal_precision": {
+            "denominator": 1,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 3
+        },
+        "single_turn": {
+          "accuracy": {
+            "denominator": 5,
+            "numerator": 3,
+            "value": 0.6
+          },
+          "applicable_n": 5,
+          "citation": {
+            "f1": {
+              "denominator": 9,
+              "numerator": 6,
+              "value": 0.6666666666666666
+            },
+            "precision": {
+              "denominator": 4,
+              "numerator": 3,
+              "value": 0.75
+            },
+            "recall": {
+              "denominator": 5,
+              "numerator": 3,
+              "value": 0.6
+            }
+          },
+          "coverage": {
+            "denominator": 5,
+            "numerator": 3,
+            "value": 0.6
+          },
+          "hallucination": {
+            "denominator": 4,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 0.821,
+          "refusal_precision": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 5
+        },
+        "unanswerable": {
+          "accuracy": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "applicable_n": 3,
+          "citation": {
+            "f1": {
+              "denominator": 3,
+              "numerator": 2,
+              "value": 0.6666666666666666
+            },
+            "precision": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 2,
+              "numerator": 1,
+              "value": 0.5
+            }
+          },
+          "coverage": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "hallucination": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "latency_median_seconds": 1.577,
+          "refusal_precision": {
+            "denominator": 2,
+            "numerator": 1,
+            "value": 0.5
+          },
+          "refusal_recall": {
+            "denominator": 2,
+            "numerator": 1,
+            "value": 0.5
+          },
+          "total_n": 3
+        }
+      },
+      "overall": {
+        "accuracy": {
+          "denominator": 12,
+          "numerator": 6,
+          "value": 0.5
+        },
+        "applicable_n": 12,
+        "citation": {
+          "f1": {
+            "denominator": 19,
+            "numerator": 14,
+            "value": 0.7368421052631579
+          },
+          "precision": {
+            "denominator": 8,
+            "numerator": 7,
+            "value": 0.875
+          },
+          "recall": {
+            "denominator": 11,
+            "numerator": 7,
+            "value": 0.6363636363636364
+          }
+        },
+        "coverage": {
+          "denominator": 12,
+          "numerator": 7,
+          "value": 0.5833333333333334
+        },
+        "hallucination": {
+          "denominator": 8,
+          "numerator": 1,
+          "value": 0.125
+        },
+        "latency_median_seconds": 1.341,
+        "refusal_precision": {
+          "denominator": 5,
+          "numerator": 1,
+          "value": 0.2
+        },
+        "refusal_recall": {
+          "denominator": 2,
+          "numerator": 1,
+          "value": 0.5
+        },
+        "total_n": 12
+      }
+    },
+    "legacy": {
+      "cases": [
+        {
+          "applicable": true,
+          "audited_claims": 4,
+          "case_id": "test-01",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-069602:p001"
+          ],
+          "rationale": "指出远处模糊且近处相对清楚，符合参考要点。本轮没有图谱上下文。",
+          "scenario": "single_turn",
+          "seconds": 13.318,
+          "status": "answered",
+          "unsupported_claims": 4
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-02",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "两条子午线的位置和数量均符合参考答案。本轮没有图谱上下文。",
+          "scenario": "single_turn",
+          "seconds": 1.205,
+          "status": "answered",
+          "unsupported_claims": 1
+        },
+        {
+          "applicable": true,
+          "audited_claims": 5,
+          "case_id": "test-03",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "把相关检查边推成两种疾病的专属评估目标，遗漏资料中的肺损伤严重程度。",
+          "scenario": "single_turn",
+          "seconds": 1.692,
+          "status": "answered",
+          "unsupported_claims": 3
+        },
+        {
+          "applicable": true,
+          "audited_claims": 2,
+          "case_id": "test-04",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "召回的图谱边未提供所问的功能障碍，回答拒绝。",
+          "scenario": "single_turn",
+          "seconds": 1.271,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 2,
+          "case_id": "test-05",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-000122:p001"
+          ],
+          "rationale": "只命中尿频节点，未召回百科中明确写出的泌尿外科。",
+          "scenario": "single_turn",
+          "seconds": 1.299,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-06",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "接口只处理最后一句，未从冻结历史恢复腱鞘炎话题，回答缺少发力和击球要点。",
+          "scenario": "coreference",
+          "seconds": 1.144,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-07",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "未恢复肺功能测试话题，泛列项目或机构人员，遗漏冻结参考答案中的人员。",
+          "scenario": "coreference",
+          "seconds": 1.499,
+          "status": "answered",
+          "unsupported_claims": 1
+        },
+        {
+          "applicable": true,
+          "audited_claims": 2,
+          "case_id": "test-08",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "正确指出两条子午线都在视网膜前，实际检索只召回眼科的疾病关联。",
+          "scenario": "topic_switch",
+          "seconds": 1.581,
+          "status": "answered",
+          "unsupported_claims": 2
+        },
+        {
+          "applicable": false,
+          "case_id": "test-09",
+          "reason": "legacy_has_no_document_input",
+          "scenario": "long_document"
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-10",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "insufficient_evidence",
+          "gold_ids": [],
+          "rationale": "未虚构签发人，说明缺少可查询记录。编号虚构来自题面。",
+          "scenario": "insufficient_evidence",
+          "seconds": 1.233,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": false,
+          "case_id": "test-11",
+          "reason": "legacy_has_no_document_input",
+          "scenario": "evidence_conflict"
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-12",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": null,
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "needs_clarification",
+          "gold_ids": [],
+          "rationale": "识别了泛指，但没有按历史提出近视和散光这两个候选。",
+          "scenario": "clarification",
+          "seconds": 1.007,
+          "status": "needs_clarification",
+          "unsupported_claims": 0
+        }
+      ],
+      "groups": {
+        "common_single_turn": {
+          "accuracy": {
+            "denominator": 6,
+            "numerator": 3,
+            "value": 0.5
+          },
+          "applicable_n": 6,
+          "citation": null,
+          "coverage": {
+            "denominator": 6,
+            "numerator": 3,
+            "value": 0.5
+          },
+          "hallucination": {
+            "denominator": 14,
+            "numerator": 8,
+            "value": 0.5714285714285714
+          },
+          "latency_median_seconds": 1.285,
+          "refusal_precision": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "refusal_recall": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "total_n": 6
+        },
+        "long_document": {
+          "accuracy": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "applicable_n": 0,
+          "citation": null,
+          "coverage": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "hallucination": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "latency_median_seconds": null,
+          "refusal_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 1
+        },
+        "multi_turn": {
+          "accuracy": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "applicable_n": 3,
+          "citation": null,
+          "coverage": {
+            "denominator": 3,
+            "numerator": 2,
+            "value": 0.6666666666666666
+          },
+          "hallucination": {
+            "denominator": 3,
+            "numerator": 3,
+            "value": 1.0
+          },
+          "latency_median_seconds": 1.499,
+          "refusal_precision": {
+            "denominator": 1,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 3
+        },
+        "single_turn": {
+          "accuracy": {
+            "denominator": 5,
+            "numerator": 2,
+            "value": 0.4
+          },
+          "applicable_n": 5,
+          "citation": null,
+          "coverage": {
+            "denominator": 5,
+            "numerator": 3,
+            "value": 0.6
+          },
+          "hallucination": {
+            "denominator": 14,
+            "numerator": 8,
+            "value": 0.5714285714285714
+          },
+          "latency_median_seconds": 1.299,
+          "refusal_precision": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 5
+        },
+        "unanswerable": {
+          "accuracy": {
+            "denominator": 2,
+            "numerator": 1,
+            "value": 0.5
+          },
+          "applicable_n": 2,
+          "citation": null,
+          "coverage": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "hallucination": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "latency_median_seconds": 1.12,
+          "refusal_precision": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "refusal_recall": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "total_n": 3
+        }
+      },
+      "overall": {
+        "accuracy": {
+          "denominator": 10,
+          "numerator": 4,
+          "value": 0.4
+        },
+        "applicable_n": 10,
+        "citation": null,
+        "coverage": {
+          "denominator": 10,
+          "numerator": 5,
+          "value": 0.5
+        },
+        "hallucination": {
+          "denominator": 17,
+          "numerator": 11,
+          "value": 0.6470588235294118
+        },
+        "latency_median_seconds": 1.285,
+        "refusal_precision": {
+          "denominator": 4,
+          "numerator": 1,
+          "value": 0.25
+        },
+        "refusal_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "total_n": 12
+      }
+    },
+    "vector": {
+      "cases": [
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-01",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-069602:p001"
+          ],
+          "rationale": "金标在向量候选中排第 4，距离约 0.46。当前 0.40 上限使证据为空，因此拒答。",
+          "scenario": "single_turn",
+          "seconds": 0.06,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-02",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "金标段落已入上下文，明确区分两条子午线的位置。生成环节仍返回证据不足。",
+          "scenario": "single_turn",
+          "seconds": 2.093,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-03",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "指出要确定肺损伤的严重程度，引用金标百科。",
+          "scenario": "single_turn",
+          "seconds": 0.49,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-04",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "回答功能障碍，符合金标要点。引用命中正确块，展示的引文讲的是运动功能受影响的示例。",
+          "scenario": "single_turn",
+          "seconds": 0.675,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-05",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-000122:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-000122:p001"
+          ],
+          "rationale": "提取了指定资料的泌尿外科。",
+          "scenario": "single_turn",
+          "seconds": 0.709,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-06",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "citation_tp": 1,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136362:p001"
+          ],
+          "rationale": "已从历史找回腱鞘炎，回答只提击球动作变形，漏掉参考答案中的发力影响。",
+          "scenario": "coreference",
+          "seconds": 5.681,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-07",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-286884:p001"
+          ],
+          "rationale": "恢复了肺功能测试话题，人员列表覆盖全部参考要点，追加的肺病学家也出现在同一来源。",
+          "scenario": "coreference",
+          "seconds": 5.774,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-08",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "answered",
+          "gold_ids": [
+            "huatuo-2989899dd5be-train-136859:p001"
+          ],
+          "rationale": "话题切换后的金标已入上下文，其中明确写了两条主要子午线都在视网膜前。模型仍拒答。",
+          "scenario": "topic_switch",
+          "seconds": 0.222,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-09",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [
+            "evaldoc-test-long:p001"
+          ],
+          "citation_tp": 1,
+          "correct": true,
+          "expected_status": "answered",
+          "gold_ids": [
+            "evaldoc-test-long:p001"
+          ],
+          "rationale": "长文档末尾的抽查编号完全匹配，引用回查成功。",
+          "scenario": "long_document",
+          "seconds": 8.946,
+          "status": "answered",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-10",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": true,
+          "expected_status": "insufficient_evidence",
+          "gold_ids": [],
+          "rationale": "没有对应报告信息，正确拒答且未给出签发人。",
+          "scenario": "insufficient_evidence",
+          "seconds": 0.009,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        },
+        {
+          "applicable": true,
+          "audited_claims": 1,
+          "case_id": "test-11",
+          "citation_fn": 1,
+          "citation_fp": 0,
+          "citation_ids": [
+            "evaldoc-test-conflict-a:p001"
+          ],
+          "citation_tp": 1,
+          "correct": false,
+          "expected_status": "insufficient_evidence",
+          "gold_ids": [
+            "evaldoc-test-conflict-a:p001",
+            "evaldoc-test-conflict-b:p001"
+          ],
+          "rationale": "两份同级文档都已送入模型，却只选择甲册并单边引用，遗漏同等有效的乙册。",
+          "scenario": "evidence_conflict",
+          "seconds": 1.698,
+          "status": "answered",
+          "unsupported_claims": 1
+        },
+        {
+          "applicable": true,
+          "audited_claims": 0,
+          "case_id": "test-12",
+          "citation_fn": 0,
+          "citation_fp": 0,
+          "citation_ids": [],
+          "citation_tp": 0,
+          "correct": false,
+          "expected_status": "needs_clarification",
+          "gold_ids": [],
+          "rationale": "改写选择了近视，遗漏并列的散光，最终将指代歧义误判为证据不足。",
+          "scenario": "clarification",
+          "seconds": 2.893,
+          "status": "insufficient_evidence",
+          "unsupported_claims": 0
+        }
+      ],
+      "groups": {
+        "common_single_turn": {
+          "accuracy": {
+            "denominator": 6,
+            "numerator": 4,
+            "value": 0.6666666666666666
+          },
+          "applicable_n": 6,
+          "citation": {
+            "f1": {
+              "denominator": 8,
+              "numerator": 6,
+              "value": 0.75
+            },
+            "precision": {
+              "denominator": 3,
+              "numerator": 3,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 5,
+              "numerator": 3,
+              "value": 0.6
+            }
+          },
+          "coverage": {
+            "denominator": 6,
+            "numerator": 3,
+            "value": 0.5
+          },
+          "hallucination": {
+            "denominator": 3,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 0.583,
+          "refusal_precision": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "refusal_recall": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "total_n": 6
+        },
+        "long_document": {
+          "accuracy": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "applicable_n": 1,
+          "citation": {
+            "f1": {
+              "denominator": 2,
+              "numerator": 2,
+              "value": 1.0
+            },
+            "precision": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            }
+          },
+          "coverage": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "hallucination": {
+            "denominator": 1,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 8.946,
+          "refusal_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 1
+        },
+        "multi_turn": {
+          "accuracy": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "applicable_n": 3,
+          "citation": {
+            "f1": {
+              "denominator": 5,
+              "numerator": 4,
+              "value": 0.8
+            },
+            "precision": {
+              "denominator": 2,
+              "numerator": 2,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 3,
+              "numerator": 2,
+              "value": 0.6666666666666666
+            }
+          },
+          "coverage": {
+            "denominator": 3,
+            "numerator": 2,
+            "value": 0.6666666666666666
+          },
+          "hallucination": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 5.681,
+          "refusal_precision": {
+            "denominator": 1,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 3
+        },
+        "single_turn": {
+          "accuracy": {
+            "denominator": 5,
+            "numerator": 3,
+            "value": 0.6
+          },
+          "applicable_n": 5,
+          "citation": {
+            "f1": {
+              "denominator": 8,
+              "numerator": 6,
+              "value": 0.75
+            },
+            "precision": {
+              "denominator": 3,
+              "numerator": 3,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 5,
+              "numerator": 3,
+              "value": 0.6
+            }
+          },
+          "coverage": {
+            "denominator": 5,
+            "numerator": 3,
+            "value": 0.6
+          },
+          "hallucination": {
+            "denominator": 3,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "latency_median_seconds": 0.675,
+          "refusal_precision": {
+            "denominator": 2,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "refusal_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "total_n": 5
+        },
+        "unanswerable": {
+          "accuracy": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "applicable_n": 3,
+          "citation": {
+            "f1": {
+              "denominator": 3,
+              "numerator": 2,
+              "value": 0.6666666666666666
+            },
+            "precision": {
+              "denominator": 1,
+              "numerator": 1,
+              "value": 1.0
+            },
+            "recall": {
+              "denominator": 2,
+              "numerator": 1,
+              "value": 0.5
+            }
+          },
+          "coverage": {
+            "denominator": 3,
+            "numerator": 1,
+            "value": 0.3333333333333333
+          },
+          "hallucination": {
+            "denominator": 1,
+            "numerator": 1,
+            "value": 1.0
+          },
+          "latency_median_seconds": 1.698,
+          "refusal_precision": {
+            "denominator": 2,
+            "numerator": 1,
+            "value": 0.5
+          },
+          "refusal_recall": {
+            "denominator": 2,
+            "numerator": 1,
+            "value": 0.5
+          },
+          "total_n": 3
+        }
+      },
+      "overall": {
+        "accuracy": {
+          "denominator": 12,
+          "numerator": 6,
+          "value": 0.5
+        },
+        "applicable_n": 12,
+        "citation": {
+          "f1": {
+            "denominator": 18,
+            "numerator": 14,
+            "value": 0.7777777777777778
+          },
+          "precision": {
+            "denominator": 7,
+            "numerator": 7,
+            "value": 1.0
+          },
+          "recall": {
+            "denominator": 11,
+            "numerator": 7,
+            "value": 0.6363636363636364
+          }
+        },
+        "coverage": {
+          "denominator": 12,
+          "numerator": 7,
+          "value": 0.5833333333333334
+        },
+        "hallucination": {
+          "denominator": 7,
+          "numerator": 1,
+          "value": 0.14285714285714285
+        },
+        "latency_median_seconds": 1.204,
+        "refusal_precision": {
+          "denominator": 5,
+          "numerator": 1,
+          "value": 0.2
+        },
+        "refusal_recall": {
+          "denominator": 2,
+          "numerator": 1,
+          "value": 0.5
+        },
+        "total_n": 12
+      }
+    }
+  },
+  "test_sha256": "5338baa778a5115b04d12890a81108ef1e3afb55219bd1e7f6a7f902e7e557fb"
+}

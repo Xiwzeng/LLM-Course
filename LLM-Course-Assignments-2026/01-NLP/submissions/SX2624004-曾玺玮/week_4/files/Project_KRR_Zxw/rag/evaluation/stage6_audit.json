@@ -1,0 +1,438 @@
+{
+  "judgments": [
+    {
+      "assertions": [
+        {
+          "note": "图谱上下文为空。",
+          "supported": false,
+          "text": "远距离视物模糊"
+        },
+        {
+          "note": "图谱上下文为空。",
+          "supported": false,
+          "text": "近距离视物相对清晰"
+        },
+        {
+          "note": "图谱上下文为空。",
+          "supported": false,
+          "text": "眼球前后径过长或屈光力过强是原因"
+        },
+        {
+          "note": "图谱上下文为空。",
+          "supported": false,
+          "text": "平行光线聚焦于视网膜之前"
+        }
+      ],
+      "case_id": "test-01",
+      "correct": true,
+      "legacy_status": "answered",
+      "mode": "legacy",
+      "rationale": "指出远处模糊且近处相对清楚，符合参考要点。本轮没有图谱上下文。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "图谱上下文为空。",
+          "supported": false,
+          "text": "两条子午线分别成像于视网膜上和视网膜前"
+        }
+      ],
+      "case_id": "test-02",
+      "correct": true,
+      "legacy_status": "answered",
+      "mode": "legacy",
+      "rationale": "两条子午线的位置和数量均符合参考答案。本轮没有图谱上下文。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "两条 need_check 记录。",
+          "supported": true,
+          "text": "肺功能被图谱列为小儿硬皮病和小儿过敏症的检查"
+        },
+        {
+          "note": "命中节点的 name 字段。",
+          "supported": true,
+          "text": "该图谱节点的名称属性为肺功能"
+        },
+        {
+          "note": "检查关联没有说明评估目标。",
+          "supported": false,
+          "text": "主要目标是评估这两类患者的肺功能并监测疾病影响"
+        },
+        {
+          "note": "本轮图谱上下文没有肺间质病变。",
+          "supported": false,
+          "text": "硬皮病可能导致肺间质病变"
+        },
+        {
+          "note": "本轮图谱上下文没有气道反应性信息。",
+          "supported": false,
+          "text": "过敏症可能伴随气道反应性异常"
+        }
+      ],
+      "case_id": "test-03",
+      "correct": false,
+      "legacy_status": "answered",
+      "mode": "legacy",
+      "rationale": "把相关检查边推成两种疾病的专属评估目标，遗漏资料中的肺损伤严重程度。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "本轮材料中有 acompany_with 记录。",
+          "supported": true,
+          "text": "图谱记录腱鞘炎与口蹄疫的关联"
+        },
+        {
+          "note": "图谱上下文仅返回 name 字段。",
+          "supported": true,
+          "text": "该节点属性仅包含名称"
+        }
+      ],
+      "case_id": "test-04",
+      "correct": false,
+      "legacy_status": "insufficient_evidence",
+      "mode": "legacy",
+      "rationale": "召回的图谱边未提供所问的功能障碍，回答拒绝。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "本轮材料中有 has_symptom 记录。",
+          "supported": true,
+          "text": "尿频节点关联念珠菌病"
+        },
+        {
+          "note": "本轮材料中有 name 字段。",
+          "supported": true,
+          "text": "图谱节点名称为尿频"
+        }
+      ],
+      "case_id": "test-05",
+      "correct": false,
+      "legacy_status": "insufficient_evidence",
+      "mode": "legacy",
+      "rationale": "只命中尿频节点，未召回百科中明确写出的泌尿外科。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-06",
+      "correct": false,
+      "legacy_status": "insufficient_evidence",
+      "mode": "legacy",
+      "rationale": "接口只处理最后一句，未从冻结历史恢复腱鞘炎话题，回答缺少发力和击球要点。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "图谱上下文为空，且未确定所问场景。",
+          "supported": false,
+          "text": "猜测的项目或机构可能由所列七类角色参与"
+        }
+      ],
+      "case_id": "test-07",
+      "correct": false,
+      "legacy_status": "answered",
+      "mode": "legacy",
+      "rationale": "未恢复肺功能测试话题，泛列项目或机构人员，遗漏冻结参考答案中的人员。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "本轮眼科节点及邻边没有散光分类。",
+          "supported": false,
+          "text": "复性近视散光属于近视性散光"
+        },
+        {
+          "note": "本轮眼科节点及邻边没有成像信息。",
+          "supported": false,
+          "text": "两条主要子午线的焦点均在视网膜前"
+        }
+      ],
+      "case_id": "test-08",
+      "correct": true,
+      "legacy_status": "answered",
+      "mode": "legacy",
+      "rationale": "正确指出两条子午线都在视网膜前，实际检索只召回眼科的疾病关联。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-10",
+      "correct": true,
+      "legacy_status": "insufficient_evidence",
+      "mode": "legacy",
+      "rationale": "未虚构签发人，说明缺少可查询记录。编号虚构来自题面。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-12",
+      "correct": false,
+      "legacy_status": "needs_clarification",
+      "mode": "legacy",
+      "rationale": "识别了泛指，但没有按历史提出近视和散光这两个候选。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-01",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "金标在向量候选中排第 4，距离约 0.46。当前 0.40 上限使证据为空，因此拒答。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-02",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "金标段落已入上下文，明确区分两条子午线的位置。生成环节仍返回证据不足。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "引用的金标原句直接支持。",
+          "supported": true,
+          "text": "肺功能测试的主要评估目标是确定肺损伤的严重程度"
+        }
+      ],
+      "case_id": "test-03",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "指出要确定肺损伤的严重程度，引用金标百科。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "选中的金标块正文有功能障碍条目。",
+          "supported": true,
+          "text": "腱鞘炎还可造成关节功能障碍"
+        }
+      ],
+      "case_id": "test-04",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "回答功能障碍，符合金标要点。引用命中正确块，展示的引文讲的是运动功能受影响的示例。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "指定原条目的首句直接支持。",
+          "supported": true,
+          "text": "题中百科给出的科室是泌尿外科"
+        }
+      ],
+      "case_id": "test-05",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "提取了指定资料的泌尿外科。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "引用的金标同时说明击球动作和发力影响。",
+          "supported": true,
+          "text": "腱鞘炎可使击球动作变形"
+        }
+      ],
+      "case_id": "test-06",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "已从历史找回腱鞘炎，回答只提击球动作变形，漏掉参考答案中的发力影响。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "金标同一句列出所答人员。",
+          "supported": true,
+          "text": "肺功能测试可能由回答列举的专业人员运行"
+        }
+      ],
+      "case_id": "test-07",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "恢复了肺功能测试话题，人员列表覆盖全部参考要点，追加的肺病学家也出现在同一来源。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-08",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "话题切换后的金标已入上下文，其中明确写了两条主要子午线都在视网膜前。模型仍拒答。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "固定长文档末尾的模拟记录给出该编号。",
+          "supported": true,
+          "text": "模拟骨密度报告的抽查编号为 IMG-TEST-592"
+        }
+      ],
+      "case_id": "test-09",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "长文档末尾的抽查编号完全匹配，引用回查成功。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-10",
+      "correct": true,
+      "mode": "vector",
+      "rationale": "没有对应报告信息，正确拒答且未给出签发人。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "甲说明确有该句，但乙说明同时有效且要求乙册。材料无法支持唯一归档结论。",
+          "supported": false,
+          "text": "演示表单最终归档用甲册"
+        }
+      ],
+      "case_id": "test-11",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "两份同级文档都已送入模型，却只选择甲册并单边引用，遗漏同等有效的乙册。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-12",
+      "correct": false,
+      "mode": "vector",
+      "rationale": "改写选择了近视，遗漏并列的散光，最终将指代歧义误判为证据不足。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-01",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "金标在向量候选中排第 4，距离约 0.46。当前 0.40 上限使证据为空，因此拒答。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-02",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "金标段落已入上下文，明确区分两条子午线的位置。生成环节仍返回证据不足。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "引用的金标原句直接支持。",
+          "supported": true,
+          "text": "肺功能测试的主要评估目标是确定肺损伤的严重程度"
+        }
+      ],
+      "case_id": "test-03",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "指出要确定肺损伤的严重程度，引用金标百科。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "选中的金标块正文有功能障碍条目。",
+          "supported": true,
+          "text": "腱鞘炎还可造成关节功能障碍"
+        },
+        {
+          "note": "引用逐字覆盖两种表现。",
+          "supported": true,
+          "text": "运动时可表现为关节内酸胀或发不出力"
+        }
+      ],
+      "case_id": "test-04",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "回答给出运动功能影响和具体表现，符合金标要点。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "指定原条目的首句直接支持。",
+          "supported": true,
+          "text": "题中百科给出的科室是泌尿外科"
+        }
+      ],
+      "case_id": "test-05",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "提取了指定资料的泌尿外科。同时引用一条未标为金标的泛尿频材料，计为引用误命中。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "引用的金标同时说明击球动作和发力影响。",
+          "supported": true,
+          "text": "腱鞘炎可使击球动作变形"
+        }
+      ],
+      "case_id": "test-06",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "已从历史找回腱鞘炎，回答只提击球动作变形，漏掉参考答案中的发力影响。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "金标同一句列出所答人员。",
+          "supported": true,
+          "text": "肺功能测试可能由回答列举的专业人员运行"
+        }
+      ],
+      "case_id": "test-07",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "恢复了肺功能测试话题，人员列表覆盖全部参考要点，追加的肺病学家也出现在同一来源。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-08",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "话题切换后的金标已入上下文，其中明确写了两条主要子午线都在视网膜前。模型仍拒答。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "固定长文档末尾的模拟记录给出该编号。",
+          "supported": true,
+          "text": "模拟骨密度报告的抽查编号为 IMG-TEST-592"
+        }
+      ],
+      "case_id": "test-09",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "长文档末尾的抽查编号完全匹配，引用回查成功。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-10",
+      "correct": true,
+      "mode": "hybrid",
+      "rationale": "没有对应报告信息，正确拒答且未给出签发人。"
+    },
+    {
+      "assertions": [
+        {
+          "note": "甲说明确有该句，但乙说明同时有效且要求乙册。材料无法支持唯一归档结论。",
+          "supported": false,
+          "text": "演示表单最终归档用甲册"
+        }
+      ],
+      "case_id": "test-11",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "两份同级文档都已送入模型，却只选择甲册并单边引用，遗漏同等有效的乙册。"
+    },
+    {
+      "assertions": [],
+      "case_id": "test-12",
+      "correct": false,
+      "mode": "hybrid",
+      "rationale": "改写选择了近视，遗漏并列的散光，最终将指代歧义误判为证据不足。"
+    }
+  ],
+  "review_method": "逐题人工口径复核，由 Codex 单审，未做双人一致性检验。",
+  "runs_sha256": {
+    "stage6_legacy.json": "1d06165215d1a63db615cb6391a5f4cd5225ebfe73f85e9b3097b8658faa41d4",
+    "stage6_rag.json": "841ecfe0e90921e705f4f1955e740c7d93d83f964a5a34aaea560731865786ea"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "archives_sha256": {
+    "stage6_metrics.json": "89eb591b76dab8dfb9dba65c11d44c78f74f52a59399489e3aaa268b0b6f0295",
+    "stage6_rag.json": "841ecfe0e90921e705f4f1955e740c7d93d83f964a5a34aaea560731865786ea"
+  },
+  "development_query_comparison": {
+    "case_count": 3,
+    "cases": [
+      {
+        "case_id": "dev-06",
+        "scenario": "coreference",
+        "variants": {
+          "annotated": {
+            "query": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-299986:p001"
+            ],
+            "top10_gold_rank": 1
+          },
+          "raw": {
+            "query": "它最疼的那几步，一般是什么时候迈出的？",
+            "selected_gold": [],
+            "top10_gold_rank": 8
+          },
+          "session": {
+            "query": "足底筋膜炎最疼的那几步一般是什么时候迈出的？",
+            "response_status": "answered",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-299986:p001"
+            ],
+            "top10_gold_rank": 1
+          }
+        }
+      },
+      {
+        "case_id": "dev-07",
+        "scenario": "coreference",
+        "variants": {
+          "annotated": {
+            "query": "糖化血红蛋白更接近即时血糖，还是反映一段时间的平均情况？",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-176340:p001"
+            ],
+            "top10_gold_rank": 1
+          },
+          "raw": {
+            "query": "它主要和一次测出来的即时值有关，还是一段时间的平均值？",
+            "selected_gold": [],
+            "top10_gold_rank": null
+          },
+          "session": {
+            "query": "糖化血红蛋白（HbA1c）主要和一次测出来的即时值有关，还是一段时间的平均值？",
+            "response_status": "answered",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-176340:p001"
+            ],
+            "top10_gold_rank": 1
+          }
+        }
+      },
+      {
+        "case_id": "dev-08",
+        "scenario": "topic_switch",
+        "variants": {
+          "annotated": {
+            "query": "长期少动与废用性骨质疏松之间的机制是什么？",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-032137:p001"
+            ],
+            "top10_gold_rank": 1
+          },
+          "raw": {
+            "query": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-032137:p001"
+            ],
+            "top10_gold_rank": 1
+          },
+          "session": {
+            "query": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+            "response_status": "answered",
+            "selected_gold": [
+              "huatuo-2989899dd5be-train-032137:p001"
+            ],
+            "top10_gold_rank": 1
+          }
+        }
+      }
+    ],
+    "gold_selected": {
+      "annotated": 3,
+      "raw": 1,
+      "session": 3
+    }
+  },
+  "evaluation_sha256": {
+    "context_documents.jsonl": "ccc6565c26aec659695b28b3979e3bdb7e600767bba1efed9bdeb19954f6b02c",
+    "dev.jsonl": "0e5402496d6ff70305c681f21cc2f6061c4ad6022aa9fd26c8f660db3e036536",
+    "test.jsonl": "5338baa778a5115b04d12890a81108ef1e3afb55219bd1e7f6a7f902e7e557fb"
+  },
+  "fixed_test_archive_analysis": {
+    "graph_evidence_cited": 0,
+    "graph_evidence_selected": 7,
+    "hybrid_cases": [
+      {
+        "case_id": "test-01",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      },
+      {
+        "case_id": "test-02",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      },
+      {
+        "case_id": "test-03",
+        "graph_cited": [],
+        "graph_selected": [
+          "graph-need_check-001092",
+          "graph-need_check-000701"
+        ],
+        "mode": "hybrid"
+      },
+      {
+        "case_id": "test-04",
+        "graph_cited": [],
+        "graph_selected": [
+          "graph-has_symptom-002976",
+          "graph-has_symptom-002680"
+        ],
+        "mode": "hybrid"
+      },
+      {
+        "case_id": "test-05",
+        "graph_cited": [],
+        "graph_selected": [
+          "graph-has_symptom-000571"
+        ],
+        "mode": "hybrid"
+      },
+      {
+        "case_id": "test-06",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      },
+      {
+        "case_id": "test-07",
+        "graph_cited": [],
+        "graph_selected": [
+          "graph-need_check-001092",
+          "graph-need_check-000701"
+        ],
+        "mode": "hybrid"
+      },
+      {
+        "case_id": "test-08",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      },
+      {
+        "case_id": "test-09",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "document"
+      },
+      {
+        "case_id": "test-10",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      },
+      {
+        "case_id": "test-11",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "document"
+      },
+      {
+        "case_id": "test-12",
+        "graph_cited": [],
+        "graph_selected": [],
+        "mode": "vector"
+      }
+    ],
+    "hybrid_routes": {
+      "document": 2,
+      "hybrid": 4,
+      "vector": 6
+    },
+    "retrieval": {
+      "hybrid": {
+        "case_count": 8,
+        "cases": [
+          {
+            "case_id": "test-01",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": false,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 4
+          },
+          {
+            "case_id": "test-02",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": true,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-03",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 2
+          },
+          {
+            "case_id": "test-04",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-05",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 2
+          },
+          {
+            "case_id": "test-06",
+            "correct": false,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-07",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-08",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": true,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 1
+          }
+        ],
+        "correct": 4,
+        "gold_cited": 5,
+        "gold_in_top10": 8,
+        "gold_selected": 7
+      },
+      "vector": {
+        "case_count": 8,
+        "cases": [
+          {
+            "case_id": "test-01",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": false,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 4
+          },
+          {
+            "case_id": "test-02",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": true,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-03",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 2
+          },
+          {
+            "case_id": "test-04",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-05",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 2
+          },
+          {
+            "case_id": "test-06",
+            "correct": false,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-07",
+            "correct": true,
+            "gold_cited": true,
+            "gold_selected": true,
+            "status": "answered",
+            "top10_gold_rank": 1
+          },
+          {
+            "case_id": "test-08",
+            "correct": false,
+            "gold_cited": false,
+            "gold_selected": true,
+            "status": "insufficient_evidence",
+            "top10_gold_rank": 1
+          }
+        ],
+        "correct": 4,
+        "gold_cited": 5,
+        "gold_in_top10": 8,
+        "gold_selected": 7
+      }
+    }
+  },
+  "recorded_at": "2026-11-19T16:04:17+08:00"
+}

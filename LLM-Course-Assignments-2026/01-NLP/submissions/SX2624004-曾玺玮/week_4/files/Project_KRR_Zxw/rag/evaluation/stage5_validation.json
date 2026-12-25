@@ -1,0 +1,1299 @@
+{
+  "browser_hybrid_passed": true,
+  "core_development_retrieval": {
+    "answerable": 8,
+    "cases": [
+      {
+        "case_id": "dev-01",
+        "gold": [
+          "huatuo-2989899dd5be-train-227540:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-227540:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-227540:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-227540:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-227540:p001"
+              ]
+            }
+          }
+        },
+        "question": "远视眼属于屈光不正。资料里平行光进眼后，焦点落在视网膜的哪一侧？"
+      },
+      {
+        "case_id": "dev-02",
+        "gold": [
+          "huatuo-2989899dd5be-train-176340:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 330,
+                  "subject": "传染性红斑"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1292,
+                  "subject": "小儿遗传性大疱性..."
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 13,
+                  "end": 17,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "血红蛋白",
+                  "text": "血红蛋白"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001",
+                "graph-need_check-000330",
+                "graph-need_check-001292"
+              ],
+              "expanded_queries": [
+                "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？ 检索词：血红蛋白、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            }
+          }
+        },
+        "question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？"
+      },
+      {
+        "case_id": "dev-03",
+        "gold": [
+          "huatuo-2989899dd5be-train-111115:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [
+                {
+                  "file": "rels_symptom.json",
+                  "object": "光过敏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 274,
+                  "subject": "过敏"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "全身过敏反应",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 276,
+                  "subject": "过敏"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "鼻痒",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 4506,
+                  "subject": "蔬菜皮炎"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "鼻痒",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 2302,
+                  "subject": "鼻红粒病"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "打喷嚏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 3906,
+                  "subject": "致命性中线肉芽肿"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "打喷嚏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 4505,
+                  "subject": "蔬菜皮炎"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 4,
+                  "end": 6,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "过敏",
+                  "text": "过敏"
+                },
+                {
+                  "begin": 7,
+                  "end": 9,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "鼻炎",
+                  "text": "鼻炎"
+                },
+                {
+                  "begin": 13,
+                  "end": 15,
+                  "label": "symptom",
+                  "matched_by": "exact",
+                  "name": "鼻痒",
+                  "text": "鼻痒"
+                },
+                {
+                  "begin": 18,
+                  "end": 21,
+                  "label": "symptom",
+                  "matched_by": "exact",
+                  "name": "打喷嚏",
+                  "text": "打喷嚏"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001",
+                "graph-has_symptom-000274",
+                "graph-has_symptom-000276",
+                "graph-has_symptom-004506",
+                "graph-has_symptom-002302"
+              ],
+              "expanded_queries": [
+                "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？ 检索词：过敏、鼻炎、鼻痒、打喷嚏、相关症状"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ]
+            }
+          }
+        },
+        "question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？"
+      },
+      {
+        "case_id": "dev-04",
+        "gold": [
+          "huatuo-2989899dd5be-train-032137:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [
+                {
+                  "begin": 7,
+                  "end": 11,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "骨质疏松",
+                  "text": "骨质疏松"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_graph_contribution",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            }
+          }
+        },
+        "question": "资料把‘废用性骨质疏松’和长期少动联系起来。骨形成和骨吸收的变化各是什么？"
+      },
+      {
+        "case_id": "dev-05",
+        "gold": [
+          "huatuo-2989899dd5be-train-000557:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-000557:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [
+                {
+                  "begin": 1,
+                  "end": 4,
+                  "kind": "diseases",
+                  "text": "肌劳损"
+                }
+              ],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-000557:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-000557:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-000557:p001"
+              ]
+            }
+          }
+        },
+        "question": "腰肌劳损那条百科接诊信息里，给出的医院门诊类别是哪一类？按原资料转述。"
+      },
+      {
+        "case_id": "dev-06",
+        "gold": [
+          "huatuo-2989899dd5be-train-299986:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            }
+          }
+        },
+        "question": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？"
+      },
+      {
+        "case_id": "dev-07",
+        "gold": [
+          "huatuo-2989899dd5be-train-176340:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 330,
+                  "subject": "传染性红斑"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1292,
+                  "subject": "小儿遗传性大疱性..."
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 2,
+                  "end": 6,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "血红蛋白",
+                  "text": "血红蛋白"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001",
+                "graph-need_check-000330",
+                "graph-need_check-001292"
+              ],
+              "expanded_queries": [
+                "糖化血红蛋白更接近即时血糖，还是反映一段时间的平均情况？ 检索词：血红蛋白、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            }
+          }
+        },
+        "question": "糖化血红蛋白更接近即时血糖，还是反映一段时间的平均情况？"
+      },
+      {
+        "case_id": "dev-08",
+        "gold": [
+          "huatuo-2989899dd5be-train-032137:p001"
+        ],
+        "modes": {
+          "hybrid": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [
+                {
+                  "begin": 8,
+                  "end": 12,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "骨质疏松",
+                  "text": "骨质疏松"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_graph_contribution",
+              "generation_question": null,
+              "ner_spans": [
+                {
+                  "begin": 10,
+                  "end": 12,
+                  "kind": "diseases",
+                  "text": "疏松"
+                }
+              ],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            }
+          },
+          "vector": {
+            "gold_hit": true,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            }
+          }
+        },
+        "question": "长期少动与废用性骨质疏松之间的机制是什么？"
+      },
+      {
+        "case_id": "dev-10",
+        "gold": [],
+        "modes": {
+          "hybrid": {
+            "gold_hit": false,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": []
+            }
+          },
+          "vector": {
+            "gold_hit": false,
+            "trace": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": []
+            }
+          }
+        },
+        "question": "本地百科有没有 KRR-QA-NONE-D218 这个虚构检查编号的正式出具日期？"
+      }
+    ],
+    "missing": 1,
+    "summary": {
+      "hybrid": {
+        "empty_recall_on_missing": 1,
+        "gold_hits": 8
+      },
+      "vector": {
+        "empty_recall_on_missing": 1,
+        "gold_hits": 8
+      }
+    }
+  },
+  "evaluation_sha256": {
+    "dev.jsonl": "0e5402496d6ff70305c681f21cc2f6061c4ad6022aa9fd26c8f660db3e036536",
+    "stage5_graph_dev.jsonl": "849600bdf7009aa9b1502e68bad665c16ad9c5bd620ca4c8836177f161b504b6"
+  },
+  "fallback": {
+    "baseline": {
+      "answer": "多量清水样鼻涕、鼻塞[1]",
+      "citations": [
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+          "doc_id": "huatuo-2989899dd5be-train-111115",
+          "excerpts": [
+            "连续打喷嚏嚏,多量清水样鼻涕,鼻塞"
+          ],
+          "number": 1,
+          "source_answer_index": 1,
+          "source_line": 111115,
+          "source_path": "/api/sources/huatuo-2989899dd5be-train-111115:p001",
+          "source_type": "dataset",
+          "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+          "title": "问:过敏性鼻炎有哪些症状?"
+        }
+      ],
+      "context": null,
+      "document_title": null,
+      "http": 200,
+      "reason": "supported",
+      "retrieval": {
+        "edges": [],
+        "entities": [],
+        "evidence_ids": [
+          "huatuo-2989899dd5be-train-111115:p001"
+        ],
+        "expanded_queries": [],
+        "fallback_reason": null,
+        "generation_question": null,
+        "ner_spans": [],
+        "requested_mode": "vector",
+        "used_mode": "vector",
+        "vector_evidence_ids": [
+          "huatuo-2989899dd5be-train-111115:p001"
+        ]
+      },
+      "retrieval_question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+      "seconds": 0.587,
+      "session_id": "864733bd931f40e599dad6a5e799788c",
+      "status": "answered"
+    },
+    "fallback": {
+      "answer": "多量清水样鼻涕、鼻塞[1]",
+      "citations": [
+        {
+          "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+          "doc_id": "huatuo-2989899dd5be-train-111115",
+          "excerpts": [
+            "连续打喷嚏嚏,多量清水样鼻涕,鼻塞"
+          ],
+          "number": 1,
+          "source_answer_index": 1,
+          "source_line": 111115,
+          "source_path": "/api/sources/huatuo-2989899dd5be-train-111115:p001",
+          "source_type": "dataset",
+          "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+          "title": "问:过敏性鼻炎有哪些症状?"
+        }
+      ],
+      "context": null,
+      "document_title": null,
+      "http": 200,
+      "reason": "supported",
+      "retrieval": {
+        "edges": [],
+        "entities": [
+          {
+            "begin": 4,
+            "end": 6,
+            "label": "diseases",
+            "matched_by": "exact",
+            "name": "过敏",
+            "text": "过敏"
+          },
+          {
+            "begin": 7,
+            "end": 9,
+            "label": "diseases",
+            "matched_by": "exact",
+            "name": "鼻炎",
+            "text": "鼻炎"
+          },
+          {
+            "begin": 13,
+            "end": 15,
+            "label": "symptom",
+            "matched_by": "exact",
+            "name": "鼻痒",
+            "text": "鼻痒"
+          },
+          {
+            "begin": 18,
+            "end": 21,
+            "label": "symptom",
+            "matched_by": "exact",
+            "name": "打喷嚏",
+            "text": "打喷嚏"
+          }
+        ],
+        "evidence_ids": [
+          "huatuo-2989899dd5be-train-111115:p001"
+        ],
+        "expanded_queries": [],
+        "fallback_reason": "graph_unavailable",
+        "generation_question": null,
+        "ner_spans": [],
+        "requested_mode": "hybrid",
+        "used_mode": "vector",
+        "vector_evidence_ids": [
+          "huatuo-2989899dd5be-train-111115:p001"
+        ]
+      },
+      "retrieval_question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+      "seconds": 2.706,
+      "session_id": "b0f7d7a6e8b54ec59dea86378373c403",
+      "status": "answered"
+    },
+    "outage_method": "local bound TCP port with no Neo4j listener",
+    "question": "鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+    "vector_initialized_driver": false
+  },
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "ner": {
+    "graph_link_from_ner": {
+      "question": "甲沟炎有哪些症状？",
+      "trace": {
+        "edges": [
+          {
+            "file": "rels_symptom.json",
+            "object": "发烧",
+            "relation": "has_symptom",
+            "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+            "row": 88,
+            "subject": "甲沟炎"
+          },
+          {
+            "file": "rels_symptom.json",
+            "object": "手指尖痛或触痛",
+            "relation": "has_symptom",
+            "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+            "row": 82,
+            "subject": "甲沟炎"
+          }
+        ],
+        "entities": [
+          {
+            "begin": 0,
+            "end": 3,
+            "label": "diseases",
+            "matched_by": "ner",
+            "name": "甲沟炎",
+            "text": "甲沟炎"
+          }
+        ],
+        "evidence_ids": [
+          "huatuo-2989899dd5be-train-097549:p001",
+          "graph-has_symptom-000088",
+          "graph-has_symptom-000082",
+          "huatuo-2989899dd5be-train-149412:p001"
+        ],
+        "expanded_queries": [
+          "甲沟炎有哪些症状？ 检索词：甲沟炎、相关症状"
+        ],
+        "fallback_reason": null,
+        "generation_question": null,
+        "ner_spans": [
+          {
+            "begin": 0,
+            "end": 3,
+            "kind": "diseases",
+            "text": "甲沟炎"
+          }
+        ],
+        "requested_mode": "hybrid",
+        "used_mode": "hybrid",
+        "vector_evidence_ids": [
+          "huatuo-2989899dd5be-train-097549:p001",
+          "huatuo-2989899dd5be-train-149412:p001"
+        ]
+      }
+    },
+    "long_question": {
+      "edges": [],
+      "entities": [],
+      "evidence_ids": [
+        "huatuo-2989899dd5be-train-097549:p001",
+        "huatuo-2989899dd5be-train-301136:p001"
+      ],
+      "expanded_queries": [],
+      "fallback_reason": "question_too_long_for_ner",
+      "generation_question": null,
+      "ner_spans": [],
+      "requested_mode": "hybrid",
+      "used_mode": "vector",
+      "vector_evidence_ids": [
+        "huatuo-2989899dd5be-train-097549:p001",
+        "huatuo-2989899dd5be-train-301136:p001"
+      ]
+    },
+    "query": "甲真菌病可以用养血生发胶囊吗？",
+    "reused_resources": true,
+    "spans": [
+      {
+        "begin": 0,
+        "end": 4,
+        "kind": "diseases",
+        "text": "甲真菌病"
+      },
+      {
+        "begin": 8,
+        "end": 13,
+        "kind": "drugs",
+        "text": "血生发胶囊"
+      }
+    ],
+    "unlinked_entities": {
+      "edges": [],
+      "entities": [],
+      "evidence_ids": [],
+      "expanded_queries": [],
+      "fallback_reason": "no_linked_entity",
+      "generation_question": null,
+      "ner_spans": [],
+      "requested_mode": "hybrid",
+      "used_mode": "vector",
+      "vector_evidence_ids": []
+    }
+  },
+  "passed": true,
+  "recorded_at": "2026-11-19T11:18:24+08:00",
+  "shared_policy": {
+    "candidates": 10,
+    "evidence_tokens": 1280,
+    "max_distance": 0.4,
+    "max_distance_gap": 0.025,
+    "max_passages": 5
+  },
+  "stage3_answer_and_citation_regression_passed": true,
+  "supplemental_graph_development": {
+    "cases": [
+      {
+        "case_id": "graph-dev-01",
+        "gold": [
+          "graph-has_common_drug-000102"
+        ],
+        "modes": {
+          "hybrid": {
+            "all_expected_records_cited": true,
+            "all_expected_records_retrieved": true,
+            "answer": "鱼石脂软膏与丹毒存在用药关联。[1]",
+            "answer_terms_covered": true,
+            "citations": [
+              {
+                "chunk_id": "graph-has_common_drug-000102",
+                "doc_id": "rels_commonddrug.json",
+                "excerpts": [
+                  "图谱记录显示，丹毒与鱼石脂软膏存在用药关联关系。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 102,
+                "source_path": "/api/sources/graph-has_common_drug-000102",
+                "source_type": "graph",
+                "source_url": "",
+                "title": "丹毒 · 用药关联 · 鱼石脂软膏"
+              }
+            ],
+            "cited_sources_verified": [
+              {
+                "chunk_id": "graph-has_common_drug-000102",
+                "file": "rels_commonddrug.json",
+                "row": 102,
+                "triplet": [
+                  "丹毒",
+                  "has_common_drug",
+                  "鱼石脂软膏"
+                ]
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_commonddrug.json",
+                  "object": "鱼石脂软膏",
+                  "relation": "has_common_drug",
+                  "revision": "cf3a0d2bc478a7e49fa41bf0fb2b6d421d919bec4af0a81a2c553da2b8a00b79",
+                  "row": 102,
+                  "subject": "丹毒"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 7,
+                  "end": 12,
+                  "label": "drugs",
+                  "matched_by": "exact",
+                  "name": "鱼石脂软膏",
+                  "text": "鱼石脂软膏"
+                },
+                {
+                  "begin": 13,
+                  "end": 15,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "丹毒",
+                  "text": "丹毒"
+                }
+              ],
+              "evidence_ids": [
+                "graph-has_common_drug-000102"
+              ],
+              "expanded_queries": [
+                "在项目图谱中，鱼石脂软膏与丹毒有没有用药关联？只核对这两个名称对应的数据关系。 检索词：鱼石脂软膏、丹毒、用药关联"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "在项目图谱中，鱼石脂软膏与丹毒有没有用药关联？只核对这两个名称对应的数据关系。",
+            "seconds": 1.399,
+            "session_id": "7f4fc0a253ae422db43dc9dae3b93385",
+            "status": "answered"
+          },
+          "vector": {
+            "all_expected_records_cited": false,
+            "all_expected_records_retrieved": false,
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "answer_terms_covered": false,
+            "citations": [],
+            "cited_sources_verified": [],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "在项目图谱中，鱼石脂软膏与丹毒有没有用药关联？只核对这两个名称对应的数据关系。",
+            "seconds": 0.307,
+            "session_id": "acac80da2cb34676b315fdad9d1c65ca",
+            "status": "insufficient_evidence"
+          }
+        },
+        "question": "在项目图谱中，鱼石脂软膏与丹毒有没有用药关联？只核对这两个名称对应的数据关系。",
+        "scenario": "exact_drug"
+      },
+      {
+        "case_id": "graph-dev-02",
+        "gold": [
+          "graph-cure_department-000011"
+        ],
+        "modes": {
+          "hybrid": {
+            "all_expected_records_cited": true,
+            "all_expected_records_retrieved": true,
+            "answer": "项目图谱记录了灰指甲与皮肤科的就诊科室关联。[1]",
+            "answer_terms_covered": true,
+            "citations": [
+              {
+                "chunk_id": "graph-cure_department-000011",
+                "doc_id": "rels_category.json",
+                "excerpts": [
+                  "图谱记录显示，灰指甲与皮肤科存在就诊科室关系。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 11,
+                "source_path": "/api/sources/graph-cure_department-000011",
+                "source_type": "graph",
+                "source_url": "",
+                "title": "灰指甲 · 就诊科室 · 皮肤科"
+              }
+            ],
+            "cited_sources_verified": [
+              {
+                "chunk_id": "graph-cure_department-000011",
+                "file": "rels_category.json",
+                "row": 11,
+                "triplet": [
+                  "灰指甲",
+                  "cure_department",
+                  "皮肤科"
+                ]
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_category.json",
+                  "object": "皮肤科",
+                  "relation": "cure_department",
+                  "revision": "941d11dad37293ba3b4202adcdddfb1c22a8fcb205dd78d0d5832f3002f5cfe0",
+                  "row": 11,
+                  "subject": "灰指甲"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 8,
+                  "end": 12,
+                  "label": "diseases",
+                  "matched_by": "alias",
+                  "name": "灰指甲",
+                  "text": "甲真菌病"
+                },
+                {
+                  "begin": 13,
+                  "end": 16,
+                  "label": "departments",
+                  "matched_by": "exact",
+                  "name": "皮肤科",
+                  "text": "皮肤科"
+                }
+              ],
+              "evidence_ids": [
+                "graph-cure_department-000011",
+                "huatuo-2989899dd5be-train-200623:p001"
+              ],
+              "expanded_queries": [
+                "项目图谱是否记录灰指甲与皮肤科的就诊科室关联？只按登记关系回答。 检索词：灰指甲、皮肤科、就诊科室"
+              ],
+              "fallback_reason": null,
+              "generation_question": "项目图谱是否记录灰指甲与皮肤科的就诊科室关联？只按登记关系回答。",
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "项目图谱是否记录甲真菌病与皮肤科的就诊科室关联？只按登记关系回答。",
+            "seconds": 0.776,
+            "session_id": "d0b12cd9ebd249f2b92a7d61c7b672a3",
+            "status": "answered"
+          },
+          "vector": {
+            "all_expected_records_cited": false,
+            "all_expected_records_retrieved": false,
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "answer_terms_covered": false,
+            "citations": [],
+            "cited_sources_verified": [],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "项目图谱是否记录甲真菌病与皮肤科的就诊科室关联？只按登记关系回答。",
+            "seconds": 0.012,
+            "session_id": "4751a61031a1427e836f7ab46b691a1c",
+            "status": "insufficient_evidence"
+          }
+        },
+        "question": "项目图谱是否记录甲真菌病与皮肤科的就诊科室关联？只按登记关系回答。",
+        "scenario": "disease_alias"
+      },
+      {
+        "case_id": "graph-dev-03",
+        "gold": [
+          "graph-cure_department-000024",
+          "graph-cure_department-000011"
+        ],
+        "modes": {
+          "hybrid": {
+            "all_expected_records_cited": true,
+            "all_expected_records_retrieved": true,
+            "answer": "甲沟炎关联皮肤科。[1]\n灰指甲关联皮肤科。[2]",
+            "answer_terms_covered": true,
+            "citations": [
+              {
+                "chunk_id": "graph-cure_department-000024",
+                "doc_id": "rels_category.json",
+                "excerpts": [
+                  "图谱记录显示，甲沟炎与皮肤科存在就诊科室关系。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 24,
+                "source_path": "/api/sources/graph-cure_department-000024",
+                "source_type": "graph",
+                "source_url": "",
+                "title": "甲沟炎 · 就诊科室 · 皮肤科"
+              },
+              {
+                "chunk_id": "graph-cure_department-000011",
+                "doc_id": "rels_category.json",
+                "excerpts": [
+                  "图谱记录显示，灰指甲与皮肤科存在就诊科室关系。"
+                ],
+                "number": 2,
+                "source_answer_index": 1,
+                "source_line": 11,
+                "source_path": "/api/sources/graph-cure_department-000011",
+                "source_type": "graph",
+                "source_url": "",
+                "title": "灰指甲 · 就诊科室 · 皮肤科"
+              }
+            ],
+            "cited_sources_verified": [
+              {
+                "chunk_id": "graph-cure_department-000024",
+                "file": "rels_category.json",
+                "row": 24,
+                "triplet": [
+                  "甲沟炎",
+                  "cure_department",
+                  "皮肤科"
+                ]
+              },
+              {
+                "chunk_id": "graph-cure_department-000011",
+                "file": "rels_category.json",
+                "row": 11,
+                "triplet": [
+                  "灰指甲",
+                  "cure_department",
+                  "皮肤科"
+                ]
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_category.json",
+                  "object": "皮肤科",
+                  "relation": "cure_department",
+                  "revision": "941d11dad37293ba3b4202adcdddfb1c22a8fcb205dd78d0d5832f3002f5cfe0",
+                  "row": 24,
+                  "subject": "甲沟炎"
+                },
+                {
+                  "file": "rels_category.json",
+                  "object": "皮肤科",
+                  "relation": "cure_department",
+                  "revision": "941d11dad37293ba3b4202adcdddfb1c22a8fcb205dd78d0d5832f3002f5cfe0",
+                  "row": 11,
+                  "subject": "灰指甲"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 7,
+                  "end": 10,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "甲沟炎",
+                  "text": "甲沟炎"
+                },
+                {
+                  "begin": 11,
+                  "end": 14,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "灰指甲",
+                  "text": "灰指甲"
+                },
+                {
+                  "begin": 19,
+                  "end": 22,
+                  "label": "departments",
+                  "matched_by": "exact",
+                  "name": "皮肤科",
+                  "text": "皮肤科"
+                }
+              ],
+              "evidence_ids": [
+                "graph-cure_department-000024",
+                "graph-cure_department-000011",
+                "huatuo-2989899dd5be-train-023737:p001",
+                "huatuo-2989899dd5be-train-225394:p001",
+                "huatuo-2989899dd5be-train-012214:p001"
+              ],
+              "expanded_queries": [
+                "查询项目图谱：甲沟炎和灰指甲是否都关联皮肤科？请分别核对两条关系。 检索词：甲沟炎、灰指甲、皮肤科、就诊科室"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-023737:p001",
+                "huatuo-2989899dd5be-train-225394:p001",
+                "huatuo-2989899dd5be-train-012214:p001"
+              ]
+            },
+            "retrieval_question": "查询项目图谱：甲沟炎和灰指甲是否都关联皮肤科？请分别核对两条关系。",
+            "seconds": 1.073,
+            "session_id": "788009de3390409b8ea4c5626c31f439",
+            "status": "answered"
+          },
+          "vector": {
+            "all_expected_records_cited": false,
+            "all_expected_records_retrieved": false,
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "answer_terms_covered": false,
+            "citations": [],
+            "cited_sources_verified": [],
+            "context": null,
+            "document_title": null,
+            "http": 200,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-023737:p001",
+                "huatuo-2989899dd5be-train-225394:p001",
+                "huatuo-2989899dd5be-train-012214:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-023737:p001",
+                "huatuo-2989899dd5be-train-225394:p001",
+                "huatuo-2989899dd5be-train-012214:p001"
+              ]
+            },
+            "retrieval_question": "查询项目图谱：甲沟炎和灰指甲是否都关联皮肤科？请分别核对两条关系。",
+            "seconds": 1.895,
+            "session_id": "1391ca9afcc24db1820e290d76493b43",
+            "status": "insufficient_evidence"
+          }
+        },
+        "question": "查询项目图谱：甲沟炎和灰指甲是否都关联皮肤科？请分别核对两条关系。",
+        "scenario": "multiple_entities"
+      }
+    ],
+    "summary": {
+      "hybrid": {
+        "all_gold_records_cited": 3,
+        "all_gold_records_retrieved": 3,
+        "answered": 3,
+        "answered_with_all_gold_citations": 3
+      },
+      "vector": {
+        "all_gold_records_cited": 0,
+        "all_gold_records_retrieved": 0,
+        "answered": 0,
+        "answered_with_all_gold_citations": 0
+      }
+    }
+  }
+}

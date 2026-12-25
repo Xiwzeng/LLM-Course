@@ -1,0 +1,1664 @@
+{
+  "development_sha256": "0e5402496d6ff70305c681f21cc2f6061c4ad6022aa9fd26c8f660db3e036536",
+  "fixture_sha256": "79a6eb1dec4f272507f5d3039f6cfd6734a0f8ab04aaa559cccb71c82c2d95b2",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "recorded_at": "2026-11-19T16:24:48+08:00",
+  "runs": {
+    "hybrid": {
+      "passed_turns": 9,
+      "per_scenario": {
+        "clarification": {
+          "passed": 0,
+          "total": 1
+        },
+        "followup": {
+          "passed": 4,
+          "total": 5
+        },
+        "older_topic": {
+          "passed": 1,
+          "total": 1
+        },
+        "opening": {
+          "passed": 2,
+          "total": 2
+        },
+        "topic_switch": {
+          "passed": 2,
+          "total": 2
+        }
+      },
+      "scored_turns": 11,
+      "sent_turns": 12,
+      "session_count": 2,
+      "turns": [
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "起床或久坐后，开始走路的头几步最容易感觉最疼。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？",
+          "scenario": "opening",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 1
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-02",
+          "observed": {
+            "answer": "是的，化验单上的HbA1c（糖化血红的蛋白）所指的‘前三个月血糖平均水平’是正确的。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+                "doc_id": "huatuo-2989899dd5be-train-176340",
+                "excerpts": [
+                  "糖化血红蛋白的测量主要是为了确定三个月的平均血糖水平,用作糖尿病的诊断测试,也可以用作糖尿病患者血糖控制的评估测试。 该测试仅限于三个月的平均值,因为红细胞的平均寿命为四个月。 由于个体红细胞具有不同的寿命,因此该测试用作三个月的有限量度。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 176340,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-176340:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "糖化血红蛋白是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 330,
+                  "subject": "传染性红斑"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1292,
+                  "subject": "小儿遗传性大疱性..."
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 13,
+                  "end": 17,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "血红蛋白",
+                  "text": "血红蛋白"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001",
+                "graph-need_check-000330",
+                "graph-need_check-001292"
+              ],
+              "expanded_queries": [
+                "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？ 检索词：血红蛋白、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            },
+            "retrieval_question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+          "scenario": "opening",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 1
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎最疼的那几步一般是在起床或久坐后开始走路的头几步。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎最疼的那几步一般是什么时候迈出的？",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它最疼的那几步，一般是什么时候迈出的？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 2
+        },
+        {
+          "checks": {
+            "gold_citation": false,
+            "status": false,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-07",
+          "observed": {
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "citations": [],
+            "context": null,
+            "document_title": null,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 330,
+                  "subject": "传染性红斑"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1292,
+                  "subject": "小儿遗传性大疱性..."
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 8,
+                  "end": 12,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "血红蛋白",
+                  "text": "血红蛋白"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001",
+                "graph-need_check-000330",
+                "graph-need_check-001292"
+              ],
+              "expanded_queries": [
+                "HbA1c（糖化血红蛋白）主要和一次测出来的即时值有关，还是一段时间的平均值？ 检索词：血红蛋白、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            },
+            "retrieval_question": "HbA1c（糖化血红蛋白）主要和一次测出来的即时值有关，还是一段时间的平均值？",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "insufficient_evidence"
+          },
+          "passed": false,
+          "question": "它主要和一次测出来的即时值有关，还是一段时间的平均值？",
+          "scenario": "followup",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 2
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎的疼痛位置主要在脚跟，尤其是在起床或久坐后开始走路的前几步时最明显。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "痛感以剧烈疼痛为主,通常只影响单侧的脚。在长时间休息后,脚跟突然承受重量会更痛。患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_symptom.json",
+                  "object": "疼痛",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 2976,
+                  "subject": "Jessner淋巴细胞浸"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "疼痛",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 2680,
+                  "subject": "Whitfield硬红斑"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 6,
+                  "end": 8,
+                  "label": "symptom",
+                  "matched_by": "exact",
+                  "name": "疼痛",
+                  "text": "疼痛"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001",
+                "graph-has_symptom-002976",
+                "graph-has_symptom-002680"
+              ],
+              "expanded_queries": [
+                "足底筋膜炎的疼痛位置主要在哪里？ 检索词：疼痛、相关症状"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎的疼痛位置主要在哪里？",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它的疼痛位置主要在哪里？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 3
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-02",
+          "observed": {
+            "answer": "HbA1c是血红蛋白与葡萄糖结合形成的。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+                "doc_id": "huatuo-2989899dd5be-train-176340",
+                "excerpts": [
+                  "糖化血红蛋白是血液红细胞中的血红蛋白与葡萄糖结合的产物"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 176340,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-176340:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "糖化血红蛋白是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 330,
+                  "subject": "传染性红斑"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "血红蛋白",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1292,
+                  "subject": "小儿遗传性大疱性..."
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 8,
+                  "end": 12,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "血红蛋白",
+                  "text": "血红蛋白"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-054968:p005",
+                "graph-need_check-000330",
+                "graph-need_check-001292",
+                "huatuo-2989899dd5be-train-176340:p001"
+              ],
+              "expanded_queries": [
+                "HbA1c（糖化血红蛋白）是血红蛋白和哪种物质结合形成的？ 检索词：血红蛋白、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-054968:p005"
+              ]
+            },
+            "retrieval_question": "HbA1c（糖化血红蛋白）是血红蛋白和哪种物质结合形成的？",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它是血红蛋白和哪种物质结合形成的？",
+          "scenario": "followup",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 3
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-032137:p001"
+          ],
+          "gold_from": "dev-08",
+          "observed": {
+            "answer": "废用少动减弱了骨骼的机械刺激，导致骨形成减少、骨吸收增强，从而引起骨量下降。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-032137:p001",
+                "doc_id": "huatuo-2989899dd5be-train-032137",
+                "excerpts": [
+                  "各种原因的废用少动、不负重等,对骨骼的机械刺激减弱可造成肌肉萎缩、骨形成作用减少,骨吸收作用增强形成骨质疏松。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 32137,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-032137:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "废用性骨质疏松是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            },
+            "retrieval_question": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+          "scenario": "topic_switch",
+          "session": "A",
+          "status": "answered",
+          "topic": "废用",
+          "turn": 4
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-111115:p001"
+          ],
+          "gold_from": "dev-03",
+          "observed": {
+            "answer": "多量清水样鼻涕和鼻塞[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+                "doc_id": "huatuo-2989899dd5be-train-111115",
+                "excerpts": [
+                  "多量清水样鼻涕,鼻塞"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 111115,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-111115:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "问:过敏性鼻炎有哪些症状?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_symptom.json",
+                  "object": "光过敏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 274,
+                  "subject": "过敏"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "全身过敏反应",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 276,
+                  "subject": "过敏"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "鼻痒",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 4506,
+                  "subject": "蔬菜皮炎"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "鼻痒",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 2302,
+                  "subject": "鼻红粒病"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "打喷嚏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 3906,
+                  "subject": "致命性中线肉芽肿"
+                },
+                {
+                  "file": "rels_symptom.json",
+                  "object": "打喷嚏",
+                  "relation": "has_symptom",
+                  "revision": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+                  "row": 4505,
+                  "subject": "蔬菜皮炎"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 9,
+                  "end": 11,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "过敏",
+                  "text": "过敏"
+                },
+                {
+                  "begin": 12,
+                  "end": 14,
+                  "label": "diseases",
+                  "matched_by": "exact",
+                  "name": "鼻炎",
+                  "text": "鼻炎"
+                },
+                {
+                  "begin": 18,
+                  "end": 20,
+                  "label": "symptom",
+                  "matched_by": "exact",
+                  "name": "鼻痒",
+                  "text": "鼻痒"
+                },
+                {
+                  "begin": 23,
+                  "end": 26,
+                  "label": "symptom",
+                  "matched_by": "exact",
+                  "name": "打喷嚏",
+                  "text": "打喷嚏"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001",
+                "graph-has_symptom-000274",
+                "graph-has_symptom-000276",
+                "graph-has_symptom-004506",
+                "graph-has_symptom-002302"
+              ],
+              "expanded_queries": [
+                "换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？ 检索词：过敏、鼻炎、鼻痒、打喷嚏、相关症状"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ]
+            },
+            "retrieval_question": "换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+          "scenario": "topic_switch",
+          "session": "B",
+          "status": "answered",
+          "topic": "过敏性鼻炎",
+          "turn": 4
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-032137:p001"
+          ],
+          "gold_from": "dev-08",
+          "observed": {
+            "answer": "在废用少动的情况下，骨吸收作用增强。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-032137:p001",
+                "doc_id": "huatuo-2989899dd5be-train-032137",
+                "excerpts": [
+                  "各种原因的废用少动、不负重等,对骨骼的机械刺激减弱可造成肌肉萎缩、骨形成作用减少,骨吸收作用增强形成骨质疏松。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 32137,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-032137:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "废用性骨质疏松是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            },
+            "retrieval_question": "骨吸收作用在废用少动的情况下有什么变化？",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它的骨吸收作用有什么变化？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "废用",
+          "turn": 5
+        },
+        {
+          "checks": {},
+          "expected_evidence": [],
+          "observed": {
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "citations": [],
+            "context": null,
+            "document_title": null,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "肺功能",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1092,
+                  "subject": "小儿硬皮病"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "肺功能",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 701,
+                  "subject": "小儿过敏症"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 4,
+                  "end": 7,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "肺功能",
+                  "text": "肺功能"
+                }
+              ],
+              "evidence_ids": [
+                "graph-need_check-001092",
+                "graph-need_check-000701"
+              ],
+              "expanded_queries": [
+                "我先记下肺功能和骨密度两个名字。 检索词：肺功能、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "我先记下肺功能和骨密度两个名字。",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "insufficient_evidence"
+          },
+          "passed": null,
+          "question": "我先记下肺功能和骨密度两个名字。",
+          "scenario": "setup",
+          "session": "B",
+          "status": null,
+          "turn": 5
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎在走路的前几步中最疼的一般是在起床或久坐后开始走路的头几步出现。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": "no_linked_entity",
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎在走路的前几步中最疼的一般是何时出现？",
+            "session_id": "fb96d943333345c29e016136ca6dede4",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "前面第一个病，走路的头几步一般在什么时候最疼？",
+          "scenario": "older_topic",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 6
+        },
+        {
+          "checks": {
+            "no_citation": false,
+            "status": false
+          },
+          "expected_evidence": [],
+          "observed": {
+            "answer": "肺功能测试是呼吸系统的一个完整的评估，用于确定肺损伤的严重程度。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-286884:p001",
+                "doc_id": "huatuo-2989899dd5be-train-286884",
+                "excerpts": [
+                  "肺功能测试是呼吸系统的一个完整的评估,包括病史,体检和肺功能测试。肺功能测试的主要目的是确定肺损伤的严重程度。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 286884,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-286884:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "肺功能测试是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [
+                {
+                  "file": "rels_check.json",
+                  "object": "肺功能",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 1092,
+                  "subject": "小儿硬皮病"
+                },
+                {
+                  "file": "rels_check.json",
+                  "object": "肺功能",
+                  "relation": "need_check",
+                  "revision": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+                  "row": 701,
+                  "subject": "小儿过敏症"
+                }
+              ],
+              "entities": [
+                {
+                  "begin": 0,
+                  "end": 3,
+                  "label": "checks",
+                  "matched_by": "exact",
+                  "name": "肺功能",
+                  "text": "肺功能"
+                }
+              ],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-286884:p001",
+                "graph-need_check-001092",
+                "graph-need_check-000701",
+                "huatuo-2989899dd5be-train-224496:p003"
+              ],
+              "expanded_queries": [
+                "肺功能测试是测什么的？ 检索词：肺功能、相关检查"
+              ],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "hybrid",
+              "used_mode": "hybrid",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-286884:p001",
+                "huatuo-2989899dd5be-train-224496:p003"
+              ]
+            },
+            "retrieval_question": "肺功能测试是测什么的？",
+            "session_id": "7aa422f18ef54b7a94593673b01b7ab4",
+            "status": "answered"
+          },
+          "passed": false,
+          "question": "刚才那个项目是测什么的？",
+          "scenario": "clarification",
+          "session": "B",
+          "status": "needs_clarification",
+          "turn": 6
+        }
+      ]
+    },
+    "vector": {
+      "passed_turns": 9,
+      "per_scenario": {
+        "clarification": {
+          "passed": 0,
+          "total": 1
+        },
+        "followup": {
+          "passed": 4,
+          "total": 5
+        },
+        "older_topic": {
+          "passed": 1,
+          "total": 1
+        },
+        "opening": {
+          "passed": 2,
+          "total": 2
+        },
+        "topic_switch": {
+          "passed": 2,
+          "total": 2
+        }
+      },
+      "scored_turns": 11,
+      "sent_turns": 12,
+      "session_count": 2,
+      "turns": [
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "起床或久坐后，开始走路的头几步容易感觉最疼。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "足底筋膜炎什么时候迈出第一二步容易感觉最疼？",
+          "scenario": "opening",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 1
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-02",
+          "observed": {
+            "answer": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？答案是：是的，指的是这项。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+                "doc_id": "huatuo-2989899dd5be-train-176340",
+                "excerpts": [
+                  "糖化血红蛋白的测量主要是为了确定三个月的平均血糖水平,用作糖尿病的诊断测试,也可以用作糖尿病患者血糖控制的评估测试。 该测试仅限于三个月的平均值,因为红细胞的平均寿命为四个月。 由于个体红细胞具有不同的寿命,因此该测试用作三个月的有限量度。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 176340,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-176340:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "糖化血红蛋白是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            },
+            "retrieval_question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？",
+          "scenario": "opening",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 1
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎最疼的那几步一般是在起床或久坐后开始走路的头几步。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎最疼的那几步一般是什么时候迈出的？",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它最疼的那几步，一般是什么时候迈出的？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 2
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-07",
+          "observed": {
+            "answer": "HbA1c是反映一段时间（三个月）内平均血糖水平的指标，而不是一次测出来的即时值。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-176340:p001",
+                "doc_id": "huatuo-2989899dd5be-train-176340",
+                "excerpts": [
+                  "糖化血红蛋白的测量主要是为了确定三个月的平均血糖水平"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 176340,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-176340:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "糖化血红蛋白是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-176340:p001"
+              ]
+            },
+            "retrieval_question": "HbA1c（糖化血红蛋白）主要和一次测出来的即时值有关，还是一段时间的平均值？",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它主要和一次测出来的即时值有关，还是一段时间的平均值？",
+          "scenario": "followup",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 2
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎的疼痛位置主要在脚跟，尤其是在长时间休息后脚跟突然承受重量时会更痛，起床或久坐后开始走路的前几步症状最严重。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "痛感以剧烈疼痛为主,通常只影响单侧的脚。在长时间休息后,脚跟突然承受重量会更痛。患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎的疼痛位置主要在哪里？",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它的疼痛位置主要在哪里？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 3
+        },
+        {
+          "checks": {
+            "gold_citation": false,
+            "status": false,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-176340:p001"
+          ],
+          "gold_from": "dev-02",
+          "observed": {
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "citations": [],
+            "context": null,
+            "document_title": null,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-054968:p005"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-054968:p005"
+              ]
+            },
+            "retrieval_question": "HbA1c（糖化血红蛋白）是血红蛋白和哪种物质结合形成的？",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "insufficient_evidence"
+          },
+          "passed": false,
+          "question": "它是血红蛋白和哪种物质结合形成的？",
+          "scenario": "followup",
+          "session": "B",
+          "status": "answered",
+          "topic": "糖化血红蛋白",
+          "turn": 3
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-032137:p001"
+          ],
+          "gold_from": "dev-08",
+          "observed": {
+            "answer": "废用少动减弱了骨骼的机械刺激，导致骨形成减少、骨吸收增强，从而引起骨量下降。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-032137:p001",
+                "doc_id": "huatuo-2989899dd5be-train-032137",
+                "excerpts": [
+                  "各种原因的废用少动、不负重等,对骨骼的机械刺激减弱可造成肌肉萎缩、骨形成作用减少,骨吸收作用增强形成骨质疏松。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 32137,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-032137:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "废用性骨质疏松是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            },
+            "retrieval_question": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。",
+          "scenario": "topic_switch",
+          "session": "A",
+          "status": "answered",
+          "topic": "废用",
+          "turn": 4
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-111115:p001"
+          ],
+          "gold_from": "dev-03",
+          "observed": {
+            "answer": "多量清水样鼻涕、鼻塞[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-111115:p001",
+                "doc_id": "huatuo-2989899dd5be-train-111115",
+                "excerpts": [
+                  "连续打喷嚏嚏,多量清水样鼻涕,鼻塞"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 111115,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-111115:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "问:过敏性鼻炎有哪些症状?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-111115:p001"
+              ]
+            },
+            "retrieval_question": "换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？",
+          "scenario": "topic_switch",
+          "session": "B",
+          "status": "answered",
+          "topic": "过敏性鼻炎",
+          "turn": 4
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-032137:p001"
+          ],
+          "gold_from": "dev-08",
+          "observed": {
+            "answer": "在废用少动的情况下，骨吸收作用增强。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-032137:p001",
+                "doc_id": "huatuo-2989899dd5be-train-032137",
+                "excerpts": [
+                  "各种原因的废用少动、不负重等,对骨骼的机械刺激减弱可造成肌肉萎缩、骨形成作用减少,骨吸收作用增强形成骨质疏松。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 32137,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-032137:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "废用性骨质疏松是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-032137:p001"
+              ]
+            },
+            "retrieval_question": "骨吸收作用在废用少动的情况下有什么变化？",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "它的骨吸收作用有什么变化？",
+          "scenario": "followup",
+          "session": "A",
+          "status": "answered",
+          "topic": "废用",
+          "turn": 5
+        },
+        {
+          "checks": {},
+          "expected_evidence": [],
+          "observed": {
+            "answer": "当前知识库缺少能直接支持这个回答的证据，暂时无法确定。",
+            "citations": [],
+            "context": null,
+            "document_title": null,
+            "reason": "missing_evidence",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": []
+            },
+            "retrieval_question": "我先记下肺功能和骨密度两个名字。",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "insufficient_evidence"
+          },
+          "passed": null,
+          "question": "我先记下肺功能和骨密度两个名字。",
+          "scenario": "setup",
+          "session": "B",
+          "status": null,
+          "turn": 5
+        },
+        {
+          "checks": {
+            "gold_citation": true,
+            "status": true,
+            "topic": true
+          },
+          "expected_evidence": [
+            "huatuo-2989899dd5be-train-299986:p001"
+          ],
+          "gold_from": "dev-06",
+          "observed": {
+            "answer": "足底筋膜炎在走路的前几步中最疼的一般是在起床或久坐后开始走路的头几步出现。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-299986:p001",
+                "doc_id": "huatuo-2989899dd5be-train-299986",
+                "excerpts": [
+                  "患者通常表示起床或久坐后,开始走路的头几步症状最严重。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 299986,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-299986:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "请描述足底筋膜炎的症状及体征"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-299986:p001"
+              ]
+            },
+            "retrieval_question": "足底筋膜炎在走路的前几步中最疼的一般是何时出现？",
+            "session_id": "52cbab8269454c0c83a40a87e1e6b55f",
+            "status": "answered"
+          },
+          "passed": true,
+          "question": "前面第一个病，走路的头几步一般在什么时候最疼？",
+          "scenario": "older_topic",
+          "session": "A",
+          "status": "answered",
+          "topic": "足底筋膜炎",
+          "turn": 6
+        },
+        {
+          "checks": {
+            "no_citation": false,
+            "status": false
+          },
+          "expected_evidence": [],
+          "observed": {
+            "answer": "肺功能测试是评估呼吸系统的完整过程，主要目的是确定肺损伤的严重程度。[1]",
+            "citations": [
+              {
+                "chunk_id": "huatuo-2989899dd5be-train-286884:p001",
+                "doc_id": "huatuo-2989899dd5be-train-286884",
+                "excerpts": [
+                  "肺功能测试是呼吸系统的一个完整的评估,包括病史,体检和肺功能测试。肺功能测试的主要目的是确定肺损伤的严重程度。"
+                ],
+                "number": 1,
+                "source_answer_index": 1,
+                "source_line": 286884,
+                "source_path": "/api/sources/huatuo-2989899dd5be-train-286884:p001",
+                "source_type": "dataset",
+                "source_url": "https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa/blob/2989899dd5bed83cf9bd17cf9fff9889705436e2/train_datasets.jsonl",
+                "title": "肺功能测试是什么?"
+              }
+            ],
+            "context": null,
+            "document_title": null,
+            "reason": "supported",
+            "retrieval": {
+              "edges": [],
+              "entities": [],
+              "evidence_ids": [
+                "huatuo-2989899dd5be-train-286884:p001",
+                "huatuo-2989899dd5be-train-224496:p003"
+              ],
+              "expanded_queries": [],
+              "fallback_reason": null,
+              "generation_question": null,
+              "ner_spans": [],
+              "requested_mode": "vector",
+              "used_mode": "vector",
+              "vector_evidence_ids": [
+                "huatuo-2989899dd5be-train-286884:p001",
+                "huatuo-2989899dd5be-train-224496:p003"
+              ]
+            },
+            "retrieval_question": "肺功能测试是测什么的？",
+            "session_id": "136485d7413b4ffcb0e7c28efb910193",
+            "status": "answered"
+          },
+          "passed": false,
+          "question": "刚才那个项目是测什么的？",
+          "scenario": "clarification",
+          "session": "B",
+          "status": "needs_clarification",
+          "turn": 6
+        }
+      ]
+    }
+  }
+}

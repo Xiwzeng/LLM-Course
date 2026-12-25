@@ -1,0 +1,6 @@
+{"document_id":"evaldoc-dev-long","kind":"long","title":"虚构检验科培训质控手册","position":"middle","target_tokens":34500,"evidence_text":"【血常规培训演示批复核】本手册仅供课程模拟。该演示批的复核编号为 QC-DEV-731。"}
+{"document_id":"evaldoc-test-long","kind":"long","title":"虚构影像科培训归档手册","position":"end","target_tokens":34500,"evidence_text":"【骨密度演示抽查】此为虚构记录。模拟骨密度报告的抽查编号为 IMG-TEST-592。"}
+{"document_id":"evaldoc-dev-conflict-a","kind":"excerpt","title":"模拟检验登记通知甲","evidence_text":"课程模拟资料。演示批复核窗口安排在上午。"}
+{"document_id":"evaldoc-dev-conflict-b","kind":"excerpt","title":"模拟检验登记通知乙","evidence_text":"课程模拟资料。演示批复核窗口安排在下午。"}
+{"document_id":"evaldoc-test-conflict-a","kind":"excerpt","title":"模拟影像归档说明甲","evidence_text":"课程模拟资料。演示表单最终归档在甲册。"}
+{"document_id":"evaldoc-test-conflict-b","kind":"excerpt","title":"模拟影像归档说明乙","evidence_text":"课程模拟资料。演示表单最终归档在乙册。"}

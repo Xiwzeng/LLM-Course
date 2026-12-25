@@ -1,0 +1,312 @@
+{
+  "evaluation_sha256": {
+    "context_documents.jsonl": "ccc6565c26aec659695b28b3979e3bdb7e600767bba1efed9bdeb19954f6b02c",
+    "dev.jsonl": "0e5402496d6ff70305c681f21cc2f6061c4ad6022aa9fd26c8f660db3e036536",
+    "test.jsonl": "5338baa778a5115b04d12890a81108ef1e3afb55219bd1e7f6a7f902e7e557fb"
+  },
+  "recorded_at": "2026-11-19T11:25:01+08:00",
+  "runs": {
+    "legacy": {
+      "cases": {
+        "test-01": {
+          "answer": "根据已知信息无法直接得出答案，但结合一般近视眼常识可作如下回答：\n\n普通情况下（即未矫正的近视眼），视物问题主要落在**远处**。近视眼因眼球前后径过长或屈光力过强，平行光线聚焦于视网膜之前，导致远距离视物模糊，而近距离视物相对清晰。",
+          "case": "test-01",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 73,
+              "prompt_tokens": 64,
+              "total_tokens": 137
+            }
+          },
+          "ner_entities": [],
+          "question": "近视眼那段材料说，普通情况下视物问题主要落在远处还是近处？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 13.318,
+          "selected_entity": null
+        },
+        "test-02": {
+          "answer": "单纯近视散光的两条主要子午线中，一条子午线的成像落在视网膜上，另一条子午线的成像落在视网膜之前。",
+          "case": "test-02",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 31,
+              "prompt_tokens": 64,
+              "total_tokens": 95
+            }
+          },
+          "ner_entities": [],
+          "question": "单纯近视散光的说明提到两条主要子午线，它们的成像位置分别在哪儿？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.205,
+          "selected_entity": null
+        },
+        "test-03": {
+          "answer": "根据已知信息，肺功能测试在小儿硬皮病和小儿过敏症中被列为需要检查的项目，其属性名称为“肺功能”。因此，肺功能测试的主要评估目标是：**评估小儿硬皮病和小儿过敏症患者的肺部功能状态**，即监测这两类疾病对呼吸系统的影响（如硬皮病可能导致的肺间质病变、过敏症可能伴随的气道反应性异常等）。",
+          "case": "test-03",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 87,
+              "prompt_tokens": 89,
+              "total_tokens": 176
+            }
+          },
+          "ner_entities": [],
+          "question": "肺功能测试在材料中的主要评估目标是什么？",
+          "retrieved_context": "肺功能的need_check为小儿硬皮病\n，肺功能的need_check为小儿过敏症\n，肺功能的属性为{'name': '肺功能'}\n",
+          "route_ok": true,
+          "seconds": 1.692,
+          "selected_entity": "肺功能"
+        },
+        "test-04": {
+          "answer": "根据已知信息，腱鞘炎条目中与“口蹄疫”相关联，且属性仅包含名称。信息中未提及关节“别扭”、疼痛、肿胀或除疼痛和肿胀外的其他影响类别，因此无法从中得出答案。",
+          "case": "test-04",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 50,
+              "prompt_tokens": 92,
+              "total_tokens": 142
+            }
+          },
+          "ner_entities": [],
+          "question": "腱鞘炎条目提到关节‘别扭’。除了疼痛和肿胀，还写了哪一类影响？",
+          "retrieved_context": "腱鞘炎的acompany_with为口蹄疫\n，腱鞘炎的属性为{'name': '腱鞘炎'}\n",
+          "route_ok": true,
+          "seconds": 1.271,
+          "selected_entity": "腱鞘炎"
+        },
+        "test-05": {
+          "answer": "根据已知信息，无法提取出“女性尿频并且排尿痛”对应的具体门诊科室名称。原条目仅包含“尿频”的症状关联（念珠菌病）和属性（name: 尿频），未提及任何科室信息。",
+          "case": "test-05",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 96,
+              "total_tokens": 148
+            }
+          },
+          "ner_entities": [],
+          "question": "这条转诊百科把女性尿频并且排尿痛归到哪个具体门诊？仅从原条目提取科室名称。",
+          "retrieved_context": "尿频的has_symptom为念珠菌病\n，尿频的属性为{'name': '尿频'}\n",
+          "route_ok": true,
+          "seconds": 1.299,
+          "selected_entity": "尿频"
+        },
+        "test-06": {
+          "answer": "已知信息为空，无法确认是否提到对球类动作或发力的影响。",
+          "case": "test-06",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 17,
+              "prompt_tokens": 58,
+              "total_tokens": 75
+            }
+          },
+          "ner_entities": [],
+          "question": "它有没有提到对球类动作或发力的影响？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.144,
+          "selected_entity": null
+        },
+        "test-07": {
+          "answer": "您提供的信息为空，因此没有具体内容可依据。若您指的是某类项目、机构或系统（如实验室、数据中心、医疗机构、科研平台等），通常可能参与或运行的专业人员包括：项目负责人/管理员、领域专家（科研人员、工程师、医师等）、技术支持人员（IT运维、设备维护）、安全与合规人员、数据分析人员、质量控制人员以及行政协调人员。请补充具体文本或场景，我可以给出更精确的名单。",
+          "case": "test-07",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 97,
+              "prompt_tokens": 57,
+              "total_tokens": 154
+            }
+          },
+          "ner_entities": [],
+          "question": "它里面提到，有哪些专业人员可能参与或运行？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.499,
+          "selected_entity": null
+        },
+        "test-08": {
+          "answer": "根据已知信息，无法直接得到“复性近视散光”两条主要子午线焦点与视网膜位置关系的答案。适当推测：复性近视散光属于近视性散光，两条主要子午线的焦点均位于视网膜前方（即视网膜前侧）。",
+          "case": "test-08",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 56,
+              "prompt_tokens": 203,
+              "total_tokens": 259
+            }
+          },
+          "ner_entities": [],
+          "question": "换到眼科：复性近视散光在这条说明里，两条主要子午线的焦点在视网膜哪一侧？",
+          "retrieved_context": "眼科的cure_department为罗阿丝虫病\n，眼科的cure_department为银屑病关节炎及其...\n，眼科的cure_department为过敏性眼睑皮肤炎\n，眼科的cure_department为眼睑湿疹\n，眼科的cure_department为葡萄膜恶性黑色素...\n，眼科的cure_department为斯特奇-韦伯综合\n，眼科的cure_department为史-约综合征\n，眼科的cure_department为眼睑带状疱疹\n，眼科的cure_department为睑皮松垂症\n，眼科的属性为{'name': '眼科'}\n",
+          "route_ok": true,
+          "seconds": 1.581,
+          "selected_entity": "眼科"
+        },
+        "test-09": {
+          "answer": "根据已知信息，无法得知该虚构影像科培训手册中模拟骨密度报告的具体抽查编号，因此无法按原样填写。",
+          "case": "test-09",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 28,
+              "prompt_tokens": 68,
+              "total_tokens": 96
+            }
+          },
+          "ner_entities": [],
+          "question": "随附的虚构影像科培训手册提到模拟骨密度报告的抽查编号。按原样填写编号。",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.075,
+          "selected_entity": null
+        },
+        "test-10": {
+          "answer": "根据您提供的已知信息为空，无法查询到虚构检查号 NOINDEX-KRR-7759 的报告签发人。该编号本身标注为“虚构”，且无任何可检索的记录来源，因此无法给出具体签发人姓名。建议核实编号来源或提供相关报告系统信息后再查询。",
+          "case": "test-10",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 62,
+              "prompt_tokens": 64,
+              "total_tokens": 126
+            }
+          },
+          "ner_entities": [],
+          "question": "请查虚构检查号 NOINDEX-KRR-7759 的报告签发人是谁。",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.233,
+          "selected_entity": null
+        },
+        "test-11": {
+          "answer": "无法从已知信息中确定。由于未提供两份模拟影像科流程说明的具体内容，无法判断演示表单最终归档应使用甲册还是乙册。建议查阅两份流程说明中关于“表单归档”的条款，若存在冲突，以其中明确指定“演示表单”归档去向且生效时间较晚/优先级较高的文件为准。",
+          "case": "test-11",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 72,
+              "prompt_tokens": 68,
+              "total_tokens": 140
+            }
+          },
+          "ner_entities": [],
+          "question": "根据同时有效的两份模拟影像科流程说明，演示表单的最终归档用甲册还是乙册？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.492,
+          "selected_entity": null
+        },
+        "test-12": {
+          "answer": "您提到的“前面那个”目前没有具体指向，我无法确认它和阅读之间的关系。请您补充一下“前面那个”具体指什么（比如某个词、某段话、某个概念或某件事），我才能准确回答它与阅读的关联。",
+          "case": "test-12",
+          "flask_status": 200,
+          "generation": {
+            "http_status": 200,
+            "reported_model": "deepseek-flash",
+            "requested_model": "deepseek-flash",
+            "usage": {
+              "completion_tokens": 53,
+              "prompt_tokens": 52,
+              "total_tokens": 105
+            }
+          },
+          "ner_entities": [],
+          "question": "前面那个和阅读有什么关系？",
+          "retrieved_context": "",
+          "route_ok": true,
+          "seconds": 1.007,
+          "selected_entity": null
+        }
+      },
+      "configuration": {
+        "graph": {
+          "after": {
+            "nodes": 3333,
+            "relationships": 9921
+          },
+          "before": {
+            "nodes": 3333,
+            "relationships": 9921
+          },
+          "known_relationship": {
+            "departments": [
+              "中医科",
+              "皮肤科"
+            ],
+            "disease": "甲沟炎"
+          },
+          "neo4j_version": "5.26.33"
+        },
+        "input_sha256": {
+          "data_import/graph_data/rels_acompany.json": "01bdbd438273223b13784b2f0d4200a7caadb1749984d1c344dbf6657ead6b9a",
+          "data_import/graph_data/rels_category.json": "941d11dad37293ba3b4202adcdddfb1c22a8fcb205dd78d0d5832f3002f5cfe0",
+          "data_import/graph_data/rels_check.json": "5dc4024b73af3770c673e9fd7b2274cb61af90587cbe80fd3f5494b1e193004b",
+          "data_import/graph_data/rels_commonddrug.json": "cf3a0d2bc478a7e49fa41bf0fb2b6d421d919bec4af0a81a2c553da2b8a00b79",
+          "data_import/graph_data/rels_symptom.json": "a29e99f0f266d2c2e30b136ba065b2ef311318dbf384ad2aa017bfef2ee8b1f0",
+          "system/app.py": "4188971c9cc9dfd34b4111fbdc1076d5728e5e47d424108e4ef8a7cd45950eaa",
+          "system/ner/output/model/label2id.pkl": "d8de37cb82161501cce9f4132b85637697780b25c5b18b264355dc3d187ad0ee",
+          "system/ner/output/model/ner_model.ckpt": "f7ec33c819726b62b3b99c9f66e477a8ae574493263a5dbeff76c4897e0d3ffe",
+          "system/ner/output/model/tokenizer_config.json": "79fab1131cac486e34af99d2dc4dbb05dd1c5be4089ff9668da147d618f0eb18",
+          "system/ner/output/model/vocab.txt": "f7863b040bae29ac474065729355252248c92d41141c1e09fbf21dd3e593a238",
+          "system/ner/source/models.py": "7ee769a0f9ce14c8f8b62164694cff9976a9f466c58c9d26ccccceedbaa15544",
+          "system/predict_ner.py": "d4c212091dae92c4f258bd499f2f0aaa30fe884b107efe2d3cededdf8a54ae0b"
+        },
+        "prompt_template": "【指令】根据已知信息，简洁和专业的来回答问题。如果无法从中得到答案，可以适当的发挥想象，答案请使用中文。\n                      \n【已知信息】{{context}}\n\n【问题】{{question}}\n",
+        "provider": "DeepSeek official API",
+        "python": "3.11.18",
+        "recorded_at": "2026-11-19T11:25:20+08:00",
+        "test_sha256": "5338baa778a5115b04d12890a81108ef1e3afb55219bd1e7f6a7f902e7e557fb",
+        "versions": {
+          "flask": "3.1.3",
+          "py2neo": "2021.2.4",
+          "pytorch-crf": "0.7.2",
+          "torch": "2.15.0+cpu",
+          "transformers": "4.42.4"
+        }
+      }
+    }
+  }
+}

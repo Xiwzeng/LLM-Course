@@ -1,0 +1,12 @@
+{"session":"A","turn":1,"scenario":"opening","question":"足底筋膜炎什么时候迈出第一二步容易感觉最疼？","status":"answered","topic":"足底筋膜炎","gold_from":"dev-06"}
+{"session":"A","turn":2,"scenario":"followup","question":"它最疼的那几步，一般是什么时候迈出的？","status":"answered","topic":"足底筋膜炎","gold_from":"dev-06"}
+{"session":"A","turn":3,"scenario":"followup","question":"它的疼痛位置主要在哪里？","status":"answered","topic":"足底筋膜炎","gold_from":"dev-06"}
+{"session":"A","turn":4,"scenario":"topic_switch","question":"换个话题，废用少动为什么会让骨量下降？请只复述资料逻辑。","status":"answered","topic":"废用","gold_from":"dev-08"}
+{"session":"A","turn":5,"scenario":"followup","question":"它的骨吸收作用有什么变化？","status":"answered","topic":"废用","gold_from":"dev-08"}
+{"session":"A","turn":6,"scenario":"older_topic","question":"前面第一个病，走路的头几步一般在什么时候最疼？","status":"answered","topic":"足底筋膜炎","gold_from":"dev-06"}
+{"session":"B","turn":1,"scenario":"opening","question":"化验单写 HbA1c（糖化血红蛋白），老百姓说的‘前三个月血糖平均水平’指的是这项吗？","status":"answered","topic":"糖化血红蛋白","gold_from":"dev-02"}
+{"session":"B","turn":2,"scenario":"followup","question":"它主要和一次测出来的即时值有关，还是一段时间的平均值？","status":"answered","topic":"糖化血红蛋白","gold_from":"dev-07"}
+{"session":"B","turn":3,"scenario":"followup","question":"它是血红蛋白和哪种物质结合形成的？","status":"answered","topic":"糖化血红蛋白","gold_from":"dev-02"}
+{"session":"B","turn":4,"scenario":"topic_switch","question":"换个话题。鼻敏感（过敏性鼻炎）一阵阵鼻痒、连着打喷嚏。资料还写了哪两种鼻部表现？","status":"answered","topic":"过敏性鼻炎","gold_from":"dev-03"}
+{"session":"B","turn":5,"scenario":"setup","question":"我先记下肺功能和骨密度两个名字。","status":null}
+{"session":"B","turn":6,"scenario":"clarification","question":"刚才那个项目是测什么的？","status":"needs_clarification"}

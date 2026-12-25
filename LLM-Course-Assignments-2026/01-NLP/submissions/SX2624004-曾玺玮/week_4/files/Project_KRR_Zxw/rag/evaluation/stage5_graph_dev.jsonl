@@ -1,0 +1,3 @@
+{"case_id":"graph-dev-01","scenario":"exact_drug","question":"在项目图谱中，鱼石脂软膏与丹毒有没有用药关联？只核对这两个名称对应的数据关系。","evidence_ids":["graph-has_common_drug-000102"],"required_entities":["鱼石脂软膏","丹毒"],"answer_terms":["鱼石脂软膏","丹毒","关联"]}
+{"case_id":"graph-dev-02","scenario":"disease_alias","question":"项目图谱是否记录甲真菌病与皮肤科的就诊科室关联？只按登记关系回答。","evidence_ids":["graph-cure_department-000011"],"required_entities":["灰指甲","皮肤科"],"answer_terms":["灰指甲","皮肤科"]}
+{"case_id":"graph-dev-03","scenario":"multiple_entities","question":"查询项目图谱：甲沟炎和灰指甲是否都关联皮肤科？请分别核对两条关系。","evidence_ids":["graph-cure_department-000024","graph-cure_department-000011"],"required_entities":["甲沟炎","灰指甲","皮肤科"],"answer_terms":["甲沟炎","灰指甲","皮肤科"]}
