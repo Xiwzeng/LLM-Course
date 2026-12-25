@@ -162,7 +162,7 @@ Set-Location .\Project_KRR_Zxw
 - [x] 汇总单轮、多轮、长文档、不可回答组的适用样本数及指标，另列三种方法共同适用的 6 道单轮题。绘制准确率图和开发集拒答阈值曲线，记录冲突漏判、澄清失败、召回过滤和多余引用等误差。 [准确率图](rag/evaluation/stage6_accuracy.png) · [阈值曲线](rag/evaluation/stage6_threshold.png)
 - [x] README 已写明环境、模型、固定语料、构建与启动命令、请求示例和 NER 训练入口。在独立的两个锁定 Python 环境中用缓存原始材料重建 5,300 条记录和 13,361 个向量块，核对索引，再用新索引启动服务并跑完评测。指标和两张图的重放 SHA-256 与归档版本一致。 [复现说明](README.md) · [独立重建验收](rag/evaluation/stage6_rebuild.json)
 - [x] 完成曾玺玮（SX2624004）的课程 Markdown 报告，含方法、数据版本、防重合检查、评分口径、指标、图表、失败案例和 Demo 截图。 [课程报告](SX2624004-曾玺玮-01-NLP.md)
-- [x] 按课程要求整理署名报告 `01-NLP/submissions/SX2624004-曾玺玮-01-NLP.md`，四周源码、图表和复现入口放在同级的 `SX2624004-曾玺玮/` 目录。[课程 Fork](https://github.com/Xiwzeng/LLM-Course)
+- [x] 将署名报告 `SX2624004-曾玺玮-01-NLP.md`、四周源码、图表和复现入口统一放入 `01-NLP/submissions/SX2624004-曾玺玮/`。[课程 Fork](https://github.com/Xiwzeng/LLM-Course)
 - [ ] 向课程上游仓库提交 PR。[PR 草稿](01-NLP-PR.md) · [NLP 专项提交要求](https://github.com/CAI-testbooks/LLM-Course/blob/main/LLM-Course-Assignments-2026/01-NLP/README.md)
 
 **阶段六本地验收（2026-11-19）**　自建基线答对 4/10 道适用题，纯向量和图谱融合均答对 6/12 道。共同单轮范围分别为 3/6、4/6、4/6。两组 RAG 均从超 32k tokens 的材料末尾提取到正确编号并回查了引文。图谱融合在固定测试集上与纯向量准确率持平，引用 F1 分别为 73.7% 和 77.8%。 [报告与失败案例](SX2624004-曾玺玮-01-NLP.md) · [阶段六复跑命令](README.md#复跑阶段六)
