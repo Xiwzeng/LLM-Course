@@ -1,6 +1,6 @@
 # 中文医疗 RAG 问答系统 · 复现入口
 
-曾玺玮（SX2624004）。[实验报告](../SX2624004-曾玺玮-01-NLP.md) · [代码仓库](https://github.com/Xiwzeng/LLM-Course) · [正式指标](week_4/files/Project_KRR_Zxw/rag/evaluation/stage6_metrics.json)
+曾玺玮（SX2624004）。[实验报告](SX2624004-曾玺玮-01-NLP.md) · [代码仓库](https://github.com/Xiwzeng/LLM-Course) · [正式指标](week_4/files/Project_KRR_Zxw/rag/evaluation/stage6_metrics.json)
 
 ## 四周源码
 
