@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2b">
+  <title>KRR 医疗知识问答</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="rail" aria-label="会话导航">
+      <a class="brand" href="/" aria-label="KRR 首页"><span class="brand-mark" aria-hidden="true">✚</span><span>KRR <small>医疗知识库</small></span></a>
+      <button id="clear" class="new-session" type="button"><span aria-hidden="true">＋</span> 新会话</button>
+      <div class="rail-note">
+        <span class="rail-label">资料来源</span>
+        <strong>华佗医疗百科</strong>
+        <p>答案附可核对的原文。你也可以提交文档，限定本轮的资料范围。</p>
+      </div>
+      <a class="docs" href="/docs" target="_blank" rel="noopener">API 文档</a>
+    </aside>
+    <main class="chat">
+      <header class="top">
+        <div><h1>医疗知识问答</h1><p>检索百科与提交的文档</p></div>
+        <div class="mode-controls">
+          <label class="sr-only" for="retrieval-mode">检索模式</label>
+          <select id="retrieval-mode"><option value="vector">纯向量</option><option value="hybrid">图谱融合</option></select>
+          <div class="mode" id="mode">百科模式</div>
+        </div>
+      </header>
+      <section class="conversation" id="conversation" aria-label="对话" tabindex="0">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h2>从一个问题开始</h2>
+          <p>可以继续追问，或展开引用查看回答依据。</p>
+          <div class="examples" aria-label="示例问题">
+            <button type="button" data-question="远视眼的光线焦点位于视网膜哪一侧？">
+              <strong>远视眼</strong><span>光线焦点位于视网膜哪一侧？</span>
+            </button>
+            <button type="button" data-question="化验单写的糖化血红蛋白，反映过去多长时间的平均血糖？">
+              <strong>糖化血红蛋白</strong><span>反映多长时间的平均血糖？</span>
+            </button>
+          </div>
+        </div>
+        <div id="messages" role="log" aria-live="polite"></div>
+      </section>
+      <div class="composer-area">
+        <form id="chat-form">
+          <div id="attachment" class="attachment" hidden>
+            <span id="attachment-title"></span><button id="use-library" type="button">切换到百科</button>
+          </div>
+          <label class="sr-only" for="question">输入问题</label>
+          <textarea id="question" rows="2" maxlength="400" placeholder="输入你要核对的问题…" required></textarea>
+          <div class="composer-actions">
+            <button id="open-document" class="text-button" type="button"><span aria-hidden="true">＋</span> 提交文档</button>
+            <button id="send" class="primary" type="submit">发送问题</button>
+          </div>
+        </form>
+        <p class="notice" id="status" role="status">仅供医疗知识科普。请勿提交个人敏感信息。</p>
+      </div>
+    </main>
+    <aside class="sources" id="sources-panel" aria-label="引用证据">
+      <div class="evidence-heading"><span class="rail-label">来源核对</span><h2>引用证据</h2></div>
+      <div id="sources"><p class="empty-source">回答带有引用时，可在这里核对原文和出处。</p></div>
+    </aside>
+  </div>
+  <dialog id="document-dialog" aria-labelledby="document-heading">
+    <form id="document-form">
+      <div class="dialog-header"><div><h2 id="document-heading">提交文档</h2><p>粘贴需要核对的文档。发送问题后，系统会估算输入 token 数。</p></div><button id="close-document" type="button" class="text-button">关闭</button></div>
+      <label for="document-title">文档标题</label>
+      <input id="document-title" maxlength="120" value="会话文档" required>
+      <label for="document-text">文档正文</label>
+      <textarea id="document-text" maxlength="200000" rows="10" required></textarea>
+      <div class="dialog-actions"><span id="document-size">0 字符</span><button class="primary" type="submit">使用文档</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
